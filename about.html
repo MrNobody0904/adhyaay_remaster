@@ -267,23 +267,23 @@
     }
 
     .lead-card {
-      flex: 0 0 clamp(280px, 28vw, 340px);
-      padding: 1.15rem;
-      border-radius: 20px;
+      flex: 0 0 clamp(330px, 31vw, 400px);
+      padding: 1.25rem;
+      border-radius: 22px;
       border: 1px solid var(--glass-border);
-      background: rgba(248, 244, 240, .9);
+      background: rgba(248, 244, 240, .92);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       box-shadow: 0 12px 32px rgba(17, 72, 84, .1), inset 0 1px 0 rgba(255, 255, 255, .92);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: .85rem;
+      gap: .9rem;
       transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease;
     }
 
     html[data-theme="dark"] .lead-card {
-      background: rgba(18, 45, 52, .88);
+      background: rgba(18, 45, 52, .9);
       border-color: rgba(234, 227, 222, .22);
     }
 
@@ -294,11 +294,11 @@
     .lead-photo-box {
       position: relative;
       width: 100%;
-      height: 215px;
-      border-radius: 14px;
+      height: clamp(290px, 36vh, 360px);
+      border-radius: 16px;
       overflow: hidden;
-      background: var(--ink);
-      color: var(--cream);
+      background: rgba(17, 72, 84, .08);
+      color: var(--ink);
       display: grid;
       place-items: center;
       font-family: 'Fraunces', Georgia, serif;
@@ -306,13 +306,18 @@
       font-weight: 600;
     }
 
+    html[data-theme="dark"] .lead-photo-box {
+      background: rgba(234, 227, 222, .08);
+      color: var(--cream);
+    }
+
     .lead-photo-box img {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center top;
+      object-fit: contain;
+      object-position: center center;
       transition: transform .45s cubic-bezier(.22, 1, .36, 1);
     }
 
@@ -538,7 +543,7 @@
             <article class="lead-card">
               <div class="lead-photo-box">
                 <span>TK</span>
-                <img src="https://drive.google.com/thumbnail?id=1hdlwK5Bnb0qT7-LLaYRBlVZ8XPw8WCsI&sz=w500" alt="Twinkle Kumari" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+                <img src="https://drive.google.com/thumbnail?id=1hdlwK5Bnb0qT7-LLaYRBlVZ8XPw8WCsI&sz=w800" alt="Twinkle Kumari" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
               </div>
               <div>
                 <h3>Twinkle Kumari</h3>
@@ -551,7 +556,7 @@
             <article class="lead-card">
               <div class="lead-photo-box">
                 <span>RC</span>
-                <img src="https://drive.google.com/thumbnail?id=1TGdhcLeWn37fERG16-1-p0yGlJkgx5FY&sz=w500" alt="Rudra Narayan Chaturvedi" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+                <img src="https://drive.google.com/thumbnail?id=1TGdhcLeWn37fERG16-1-p0yGlJkgx5FY&sz=w800" alt="Rudra Narayan Chaturvedi" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
               </div>
               <div>
                 <h3>Rudra Narayan Chaturvedi</h3>
@@ -564,7 +569,7 @@
             <article class="lead-card">
               <div class="lead-photo-box">
                 <span>AK</span>
-                <img src="https://drive.google.com/thumbnail?id=1PaONYynqx-KAHmfo8POy-R7_zhmwRepG&sz=w500" alt="Aakanksha" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+                <img src="https://drive.google.com/thumbnail?id=1PaONYynqx-KAHmfo8POy-R7_zhmwRepG&sz=w800" alt="Aakanksha" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
               </div>
               <div>
                 <h3>Aakanksha</h3>
@@ -577,7 +582,7 @@
             <article class="lead-card">
               <div class="lead-photo-box">
                 <span>VG</span>
-                <img src="https://drive.google.com/thumbnail?id=1mbhHYuYOjJlIjdF5GJlYntd9pAatXXVi&sz=w500" alt="Vansh Gupta" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+                <img src="https://drive.google.com/thumbnail?id=1mbhHYuYOjJlIjdF5GJlYntd9pAatXXVi&sz=w800" alt="Vansh Gupta" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
               </div>
               <div>
                 <h3>Vansh Gupta</h3>
@@ -590,7 +595,7 @@
             <article class="lead-card">
               <div class="lead-photo-box">
                 <span>PD</span>
-                <img src="https://drive.google.com/thumbnail?id=1506gsfnZoSS83n_HRABpw4OJ795Puinx&sz=w500" alt="Priyam Kumar De" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+                <img src="https://drive.google.com/thumbnail?id=1506gsfnZoSS83n_HRABpw4OJ795Puinx&sz=w800" alt="Priyam Kumar De" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
               </div>
               <div>
                 <h3>Priyam Kumar De</h3>
@@ -603,7 +608,7 @@
             <article class="lead-card">
               <div class="lead-photo-box">
                 <span>EA</span>
-                <img src="https://drive.google.com/thumbnail?id=1s_O5NtYnigE2_a98BDMixaYyUgUKu8Ki&sz=w500" alt="Ekta Aakriti" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+                <img src="https://drive.google.com/thumbnail?id=1s_O5NtYnigE2_a98BDMixaYyUgUKu8Ki&sz=w800" alt="Ekta Aakriti" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
               </div>
               <div>
                 <h3>Ekta Aakriti</h3>
