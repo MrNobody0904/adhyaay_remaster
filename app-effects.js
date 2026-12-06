@@ -59,6 +59,16 @@
     });
   });
 
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      dropdowns.forEach((dd) => {
+        dd.classList.remove('is-open');
+        const btn = dd.querySelector('.col-trigger');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      });
+    }
+  });
+
   // 3. Animated Flock of Ink-Wash Birds Flying in the Sky
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const birdsCanvas = document.getElementById('birds-canvas');
@@ -89,7 +99,12 @@
   ];
 
   let lastTime = performance.now();
+  let rafId = null;
   function drawBirds(now) {
+    if (document.hidden) {
+      rafId = null;
+      return;
+    }
     const dt = Math.min((now - lastTime) * 0.001, 0.05);
     lastTime = now;
     const t = now * 0.001;
@@ -116,7 +131,6 @@
       ctx.lineCap = 'round';
       ctx.lineJoin = 'round';
 
-      // Delicate twin-arc ink-wash bird silhouette
       ctx.beginPath();
       ctx.moveTo(-wing, -flap * 0.65);
       ctx.quadraticCurveTo(-wing * 0.45, -wing * 0.45 - flap * 0.3, 0, 0);
@@ -125,7 +139,13 @@
       ctx.restore();
     });
 
-    requestAnimationFrame(drawBirds);
+    rafId = requestAnimationFrame(drawBirds);
   }
-  requestAnimationFrame(drawBirds);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && !rafId) {
+      lastTime = performance.now();
+      rafId = requestAnimationFrame(drawBirds);
+    }
+  });
+  rafId = requestAnimationFrame(drawBirds);
 })();

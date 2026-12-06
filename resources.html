@@ -268,7 +268,7 @@
 </head>
 <body>
   <div class="page-backdrop" aria-hidden="true">
-    <img class="page-bg-img" src="./campus-footer.jpg" alt="">
+    <img class="page-bg-img" src="./campus-footer.jpg" alt="" fetchpriority="high" decoding="async">
     <canvas class="birds-canvas" id="birds-canvas"></canvas>
   </div>
   <header class="topbar">
@@ -470,6 +470,7 @@
 
       document.getElementById('modal-close').addEventListener('click', () => modal.classList.remove('open'));
       modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.classList.remove('open'); });
       modalTabs.forEach((t) => t.addEventListener('click', () => {
         activeModalTab = t.dataset.mtab;
         modalTabs.forEach((o) => o.classList.toggle('active', o === t));
@@ -483,11 +484,22 @@
       }
       branchPills.forEach((p) => p.addEventListener('click', () => setBranchFilter(p.dataset.branch)));
 
-      fetch('./data/pyq-data.json').then((r) => r.json()).then((pyq) => {
-        pyqData = pyq;
-        renderSemesters();
-        setBranchFilter(selectedBranch);
-      });
+      async function loadResources() {
+        subjectsGrid.innerHTML = '<p style="color:var(--ink-soft);">Loading semesters &amp; subjects...</p>';
+        try {
+          const cached = sessionStorage.getItem('adhyaay-pyq-v1');
+          pyqData = cached ? JSON.parse(cached) : await fetch('./data/pyq-data.json').then((r) => {
+            if (!r.ok) throw new Error('Network error');
+            return r.json();
+          });
+          if (!cached) sessionStorage.setItem('adhyaay-pyq-v1', JSON.stringify(pyqData));
+          renderSemesters();
+          setBranchFilter(selectedBranch);
+        } catch {
+          subjectsGrid.innerHTML = '<p style="color:var(--ink);">Could not load subjects. <button type="button" class="pill-btn active" onclick="location.reload()">Retry</button></p>';
+        }
+      }
+      loadResources();
     })();
   </script>
 </body>

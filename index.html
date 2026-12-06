@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Adhyaay — IIIT Bhagalpur Study Hub</title>
+  <link rel="preload" as="image" href="./campus-footer.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1370,7 +1371,7 @@
 </head>
 <body>
   <div class="page-backdrop" aria-hidden="true">
-    <img class="page-bg-img" src="./campus-footer.jpg" alt="">
+    <img class="page-bg-img" src="./campus-footer.jpg" alt="" fetchpriority="high" decoding="async">
     <canvas class="birds-canvas" id="birds-canvas"></canvas>
     <canvas class="river-webgl" id="river-webgl"></canvas>
   </div>
@@ -1456,31 +1457,13 @@
   </header>
 
   <main id="top">
-    <!-- ================= HERO & LIVE GLOBAL SEARCH ================= -->
-    <section class="hero container">
+    <!-- ================= HERO ================= -->
+    <section class="hero container" style="padding-bottom: clamp(5rem, 14vh, 9rem);">
       <div class="hero-badge">IIIT Bhagalpur &bull; Academic Archive</div>
       <h1 class="hero-title">Every <em>PYQ, Note</em> &amp; Guide in One Calm Space.</h1>
       <p class="hero-sub">
         Built by IIIT Bhagalpur students for IIIT Bhagalpur. Browse curated previous-year question papers, lecture notes, lab manuals, and connect with seniors across all 8 semesters.
       </p>
-
-      <div class="search-wrap">
-        <div class="search-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
-          </svg>
-          <input id="global-search" type="search" placeholder="Search any subject, branch (CSE, ECE, MNC, MAE), or semester..." autocomplete="off">
-          <button id="search-clear" class="search-clear" type="button">Clear</button>
-        </div>
-        <div id="search-results" class="search-results" role="listbox" aria-label="Search results"></div>
-      </div>
-
-      <div class="hero-stats">
-        <span class="stat-pill">8 Semesters</span>
-        <span class="stat-pill">CSE &bull; ECE &bull; MNC &bull; MAE</span>
-        <span class="stat-pill" id="stat-subjects">Loading subjects...</span>
-        <span class="stat-pill" id="stat-mentors">Student Mentors</span>
-      </div>
     </section>
 
     <!-- ================= ABOUT, FOUNDER MESSAGE & CONTRIBUTORS ================= -->
@@ -1528,26 +1511,6 @@
       </div>
     </section>
   </main>
-
-  <!-- ================= SUBJECT RESOURCE MODAL ================= -->
-  <div class="modal-backdrop" id="subject-modal" role="dialog" aria-modal="true" aria-labelledby="modal-subject-title">
-    <div class="modal-card">
-      <div class="modal-head">
-        <div>
-          <span class="branch-tag" id="modal-branch-tag"></span>
-          <h3 class="modal-title" id="modal-subject-title">Subject</h3>
-        </div>
-        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">&times;</button>
-      </div>
-
-      <div class="modal-tabs" role="tablist">
-        <button class="pill-btn active" type="button" data-mtab="pyqs">Previous Year Papers (PYQs)</button>
-        <button class="pill-btn" type="button" data-mtab="notes">Lecture Notes</button>
-      </div>
-
-      <div class="modal-body" id="modal-body"></div>
-    </div>
-  </div>
 
   <!-- ================= SIGNATURE CAMPUS FOOTER ================= -->
   <footer class="site-footer">
@@ -1618,129 +1581,7 @@
         });
       }
 
-      // 2. App State & Data Loading (for Global Search + Subject Modal + Stats)
-      let pyqData = { semesters: [] };
-      let activeModalSubject = null;
-      let activeModalTab = 'pyqs';
-
-      function getDriveFolderUrl(folderId) {
-        if (!folderId || folderId.startsWith('placeholder')) return null;
-        return `https://drive.google.com/drive/folders/${folderId}`;
-      }
-
-      // Subject Modal
-      const modal = document.getElementById('subject-modal');
-      const modalTitle = document.getElementById('modal-subject-title');
-      const modalBranch = document.getElementById('modal-branch-tag');
-      const modalBody = document.getElementById('modal-body');
-      const modalTabs = document.querySelectorAll('[data-mtab]');
-
-      function renderModalBody() {
-        if (!activeModalSubject) return;
-        const folderId = activeModalTab === 'pyqs'
-          ? (activeModalSubject.pyqs_folder_id || activeModalSubject.folder_id)
-          : (activeModalSubject.notes_folder_id || activeModalSubject.folder_id);
-        const url = getDriveFolderUrl(folderId);
-        const label = activeModalTab === 'pyqs' ? 'Previous Year Question Papers' : 'Lecture Notes';
-
-        if (!url) {
-          modalBody.innerHTML = `<p style="margin:0;color:var(--ink-soft);">No ${label.toLowerCase()} folder linked yet for this subject.</p>`;
-          return;
-        }
-        modalBody.innerHTML = `
-          <p style="margin:0 0 1rem;font-size:.92rem;">
-            Access the verified Google Drive folder for <strong>${activeModalSubject.name}</strong> (${label}).
-          </p>
-          <a class="action-btn" href="${url}" target="_blank" rel="noopener noreferrer">
-            Open ${activeModalTab === 'pyqs' ? 'PYQs' : 'Notes'} in Google Drive &rarr;
-          </a>
-        `;
-      }
-
-      function openSubjectModal(sub, semNum) {
-        activeModalSubject = sub;
-        activeModalTab = 'pyqs';
-        modalBranch.textContent = `Semester ${semNum} • ${(sub.branch || 'COMMON').toUpperCase()}`;
-        modalTitle.textContent = sub.name;
-        modalTabs.forEach((t) => t.classList.toggle('active', t.dataset.mtab === 'pyqs'));
-        renderModalBody();
-        modal.classList.add('open');
-      }
-
-      document.getElementById('modal-close').addEventListener('click', () => modal.classList.remove('open'));
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) modal.classList.remove('open');
-      });
-      modalTabs.forEach((t) => {
-        t.addEventListener('click', () => {
-          activeModalTab = t.dataset.mtab;
-          modalTabs.forEach((other) => other.classList.toggle('active', other === t));
-          renderModalBody();
-        });
-      });
-
-      // Global Search across all semesters & subjects
-      const searchInput = document.getElementById('global-search');
-      const searchResults = document.getElementById('search-results');
-      const searchClear = document.getElementById('search-clear');
-
-      function updateSearch() {
-        const q = searchInput.value.trim().toLowerCase();
-        searchClear.classList.toggle('visible', q.length > 0);
-        if (!q) {
-          searchResults.classList.remove('open');
-          searchResults.innerHTML = '';
-          return;
-        }
-        const matches = [];
-        pyqData.semesters.forEach((sem) => {
-          sem.subjects.forEach((sub) => {
-            const hay = `${sub.name} ${sub.branch} semester ${sem.semester_number}`.toLowerCase();
-            if (hay.includes(q)) {
-              matches.push({ sem: sem.semester_number, sub });
-            }
-          });
-        });
-
-        searchResults.innerHTML = '';
-        if (matches.length === 0) {
-          searchResults.innerHTML = '<div style="padding:.75rem;color:var(--ink-soft);font-size:.9rem;">No matching subjects found.</div>';
-        } else {
-          matches.slice(0, 12).forEach(({ sem, sub }) => {
-            const item = document.createElement('button');
-            item.type = 'button';
-            item.className = 'search-item';
-            item.innerHTML = `<span>${sub.name}</span><span class="search-item-meta">Sem ${sem} &bull; ${(sub.branch || '').toUpperCase()}</span>`;
-            item.addEventListener('click', () => {
-              searchResults.classList.remove('open');
-              openSubjectModal(sub, sem);
-            });
-            searchResults.appendChild(item);
-          });
-        }
-        searchResults.classList.add('open');
-      }
-
-      searchInput.addEventListener('input', updateSearch);
-      searchClear.addEventListener('click', () => {
-        searchInput.value = '';
-        updateSearch();
-      });
-
-      // Fetch local datasets
-      Promise.all([
-        fetch('./data/pyq-data.json').then((r) => r.json()),
-        fetch('./data/mentors-data.json').then((r) => r.json()),
-      ]).then(([pyq, mentors]) => {
-        pyqData = pyq;
-        const totalSubs = pyqData.semesters.reduce((acc, s) => acc + s.subjects.length, 0);
-        document.getElementById('stat-subjects').textContent = `${totalSubs} Subject Folders`;
-        document.getElementById('stat-mentors').textContent = `${mentors.length} Student Mentors`;
-      }).catch((err) => {
-        console.error('Failed to load Adhyaay datasets:', err);
-      });
-
-      // 3. WebGL Live Flowing River + Floating Ink-Wash Boats (Full-Screen Background)
+      // 2. WebGL Live Flowing River + Floating Ink-Wash Boats (Full-Screen Background)
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const canvas = document.getElementById('river-webgl');
       const bgImg = document.querySelector('.page-bg-img');
@@ -1931,15 +1772,25 @@
       window.addEventListener('resize', syncCanvasToRiver);
 
       const start = performance.now();
+      let riverRaf = null;
       function render(now) {
+        if (document.hidden) {
+          riverRaf = null;
+          return;
+        }
         const t = (now - start) * 0.001;
         gl.clearColor(0, 0, 0, 0);
         gl.clear(gl.COLOR_BUFFER_BIT);
         gl.uniform1f(uTime, t);
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-        requestAnimationFrame(render);
+        riverRaf = requestAnimationFrame(render);
       }
-      requestAnimationFrame(render);
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && !riverRaf) {
+          riverRaf = requestAnimationFrame(render);
+        }
+      });
+      riverRaf = requestAnimationFrame(render);
     })();
   </script>
 </body>

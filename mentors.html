@@ -181,7 +181,7 @@
 </head>
 <body>
   <div class="page-backdrop" aria-hidden="true">
-    <img class="page-bg-img" src="./campus-footer.jpg" alt="">
+    <img class="page-bg-img" src="./campus-footer.jpg" alt="" fetchpriority="high" decoding="async">
     <canvas class="birds-canvas" id="birds-canvas"></canvas>
   </div>
   <header class="topbar">
@@ -309,10 +309,21 @@
         renderMentors();
       }));
 
-      fetch('./data/mentors-data.json').then((r) => r.json()).then((data) => {
-        mentorsData = data;
-        renderMentors();
-      });
+      async function loadMentors() {
+        mentorsGrid.innerHTML = '<p style="color:var(--ink-soft);">Loading mentors...</p>';
+        try {
+          const cached = sessionStorage.getItem('adhyaay-mentors-v1');
+          mentorsData = cached ? JSON.parse(cached) : await fetch('./data/mentors-data.json').then((r) => {
+            if (!r.ok) throw new Error('Network error');
+            return r.json();
+          });
+          if (!cached) sessionStorage.setItem('adhyaay-mentors-v1', JSON.stringify(mentorsData));
+          renderMentors();
+        } catch {
+          mentorsGrid.innerHTML = '<p style="color:var(--ink);">Could not load mentors. <button type="button" class="pill-btn active" onclick="location.reload()">Retry</button></p>';
+        }
+      }
+      loadMentors();
     })();
   </script>
 </body>
