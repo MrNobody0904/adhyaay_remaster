@@ -192,6 +192,190 @@
     }
     .lead-meta { font-size: .82rem; font-weight: 600; color: var(--ink-soft); }
 
+    /* ScrollTrigger Horizontal Showcase for Leads & Nominees */
+    .leads-scroll-stage {
+      position: relative;
+      height: 210vh;
+      margin-top: 1.25rem;
+    }
+
+    .leads-sticky {
+      position: sticky;
+      top: 84px;
+      overflow: hidden;
+      padding-block: 1rem 2rem;
+    }
+
+    .leads-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .leads-progress-track {
+      flex: 1;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(17, 72, 84, .14);
+      overflow: hidden;
+    }
+
+    html[data-theme="dark"] .leads-progress-track {
+      background: rgba(234, 227, 222, .16);
+    }
+
+    .leads-progress-bar {
+      height: 100%;
+      width: 18%;
+      border-radius: 999px;
+      background: var(--ink);
+      transition: width .12s linear;
+    }
+
+    .leads-nav-btns {
+      display: flex;
+      gap: .5rem;
+    }
+
+    .leads-nav-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: all .18s ease;
+    }
+
+    .leads-nav-btn:hover {
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .leads-track {
+      display: flex;
+      gap: 1.35rem;
+      will-change: transform;
+      perspective: 1200px;
+    }
+
+    .lead-card {
+      flex: 0 0 clamp(280px, 28vw, 340px);
+      padding: 1.15rem;
+      border-radius: 20px;
+      border: 1px solid var(--glass-border);
+      background: rgba(248, 244, 240, .9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 12px 32px rgba(17, 72, 84, .1), inset 0 1px 0 rgba(255, 255, 255, .92);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: .85rem;
+      transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease;
+    }
+
+    html[data-theme="dark"] .lead-card {
+      background: rgba(18, 45, 52, .88);
+      border-color: rgba(234, 227, 222, .22);
+    }
+
+    .lead-card:hover {
+      box-shadow: 0 18px 40px rgba(17, 72, 84, .18);
+    }
+
+    .lead-photo-box {
+      position: relative;
+      width: 100%;
+      height: 215px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--ink);
+      color: var(--cream);
+      display: grid;
+      place-items: center;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+    }
+
+    .lead-photo-box img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform .45s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    .lead-card:hover .lead-photo-box img {
+      transform: scale(1.05);
+    }
+
+    .lead-card h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.32rem;
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .lead-card p {
+      margin: 0;
+      font-size: .88rem;
+      color: var(--ink);
+      opacity: .9;
+      flex: 1;
+    }
+
+    /* Scroll reveal for other cards */
+    [data-reveal] {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      transition: opacity .65s cubic-bezier(.22, 1, .36, 1), transform .65s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    @media (max-width: 768px) {
+      .leads-scroll-stage {
+        height: auto;
+      }
+
+      .leads-sticky {
+        position: static;
+        overflow: visible;
+        padding-block: .5rem 1rem;
+      }
+
+      .leads-controls {
+        display: none;
+      }
+
+      .leads-track {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: .75rem;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .lead-card {
+        flex: 0 0 82vw;
+        scroll-snap-align: start;
+      }
+    }
+
     .linkedin-btn {
       display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
       padding: .52rem .9rem; border-radius: 10px; border: 1px solid rgba(17, 72, 84, .24);
@@ -333,83 +517,103 @@
       </div>
     </section>
 
-    <!-- The Leads and Nominees -->
+    <!-- The Leads and Nominees (ScrollTrigger Showcase) -->
     <section class="section container" id="leads">
       <p class="section-eyebrow">The Leads and Nominees</p>
       <h2 class="section-title">The people steering Adhyaay forward</h2>
 
-      <div class="cards-grid">
-        <article class="glass-card">
-          <div class="lead-head">
-            <div class="lead-avatar">TK</div>
-            <div>
-              <h3>Twinkle Kumari</h3>
-              <div class="lead-meta">CSE &bull; 3rd Year</div>
+      <div class="leads-scroll-stage" id="leads-stage">
+        <div class="leads-sticky">
+          <div class="leads-controls">
+            <div class="leads-progress-track" aria-hidden="true">
+              <div class="leads-progress-bar" id="leads-progress"></div>
+            </div>
+            <div class="leads-nav-btns">
+              <button class="leads-nav-btn" id="leads-prev" type="button" aria-label="Scroll leads left">&larr;</button>
+              <button class="leads-nav-btn" id="leads-next" type="button" aria-label="Scroll leads right">&rarr;</button>
             </div>
           </div>
-          <p>Adhyaay GS | Web Developer | DSA C++ | Sports</p>
-          <a class="linkedin-btn" href="https://www.linkedin.com/in/twinkle-kumari-b09306325" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
-        </article>
 
-        <article class="glass-card">
-          <div class="lead-head">
-            <div class="lead-avatar">RC</div>
-            <div>
-              <h3>Rudra Narayan Chaturvedi</h3>
-              <div class="lead-meta">CSE &bull; 3rd Year</div>
-            </div>
-          </div>
-          <p>Adhyaay Coordinator | Interested in Backend development</p>
-          <a class="linkedin-btn" href="https://www.linkedin.com/in/rudra-narayan-chaturvedi-b91160328" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
-        </article>
+          <div class="leads-track" id="leads-track">
+            <article class="lead-card">
+              <div class="lead-photo-box">
+                <span>TK</span>
+                <img src="https://drive.google.com/thumbnail?id=1hdlwK5Bnb0qT7-LLaYRBlVZ8XPw8WCsI&sz=w500" alt="Twinkle Kumari" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+              </div>
+              <div>
+                <h3>Twinkle Kumari</h3>
+                <div class="lead-meta">CSE &bull; 3rd Year</div>
+              </div>
+              <p>Adhyaay GS | Web Developer | DSA C++ | Sports</p>
+              <a class="linkedin-btn" href="https://www.linkedin.com/in/twinkle-kumari-b09306325" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
+            </article>
 
-        <article class="glass-card">
-          <div class="lead-head">
-            <div class="lead-avatar">AK</div>
-            <div>
-              <h3>Aakanksha</h3>
-              <div class="lead-meta">CSE &bull; 3rd Year</div>
-            </div>
-          </div>
-          <p>Currently working on DSA along with Web Development and right now I am a strategy lead in Adhyaay</p>
-          <a class="linkedin-btn" href="https://www.linkedin.com/in/aakanksha-5b4494358" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
-        </article>
+            <article class="lead-card">
+              <div class="lead-photo-box">
+                <span>RC</span>
+                <img src="https://drive.google.com/thumbnail?id=1TGdhcLeWn37fERG16-1-p0yGlJkgx5FY&sz=w500" alt="Rudra Narayan Chaturvedi" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+              </div>
+              <div>
+                <h3>Rudra Narayan Chaturvedi</h3>
+                <div class="lead-meta">CSE &bull; 3rd Year</div>
+              </div>
+              <p>Adhyaay Coordinator | Interested in Backend development</p>
+              <a class="linkedin-btn" href="https://www.linkedin.com/in/rudra-narayan-chaturvedi-b91160328" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
+            </article>
 
-        <article class="glass-card">
-          <div class="lead-head">
-            <div class="lead-avatar">VG</div>
-            <div>
-              <h3>Vansh Gupta</h3>
-              <div class="lead-meta">ECE &bull; 3rd Year</div>
-            </div>
-          </div>
-          <p>DSA | CP | Web Dev | Google Cloud | TEDx Operations Lead | Adhyaay Executive Coordinator</p>
-          <a class="linkedin-btn" href="https://www.linkedin.com/in/vansh-gupta9801" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
-        </article>
+            <article class="lead-card">
+              <div class="lead-photo-box">
+                <span>AK</span>
+                <img src="https://drive.google.com/thumbnail?id=1PaONYynqx-KAHmfo8POy-R7_zhmwRepG&sz=w500" alt="Aakanksha" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+              </div>
+              <div>
+                <h3>Aakanksha</h3>
+                <div class="lead-meta">CSE &bull; 3rd Year</div>
+              </div>
+              <p>Currently working on DSA along with Web Development and right now I am a strategy lead in Adhyaay</p>
+              <a class="linkedin-btn" href="https://www.linkedin.com/in/aakanksha-5b4494358" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
+            </article>
 
-        <article class="glass-card">
-          <div class="lead-head">
-            <div class="lead-avatar">PD</div>
-            <div>
-              <h3>Priyam Kumar De</h3>
-              <div class="lead-meta">MNC &bull; 2nd Year</div>
-            </div>
-          </div>
-          <p>AIC Club Member | Member of Netritva, Unnati Society | ML | DL | Adhyaay Nominee</p>
-          <a class="linkedin-btn" href="http://www.linkedin.com/in/priyam-kumar-de-435511302" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
-        </article>
+            <article class="lead-card">
+              <div class="lead-photo-box">
+                <span>VG</span>
+                <img src="https://drive.google.com/thumbnail?id=1mbhHYuYOjJlIjdF5GJlYntd9pAatXXVi&sz=w500" alt="Vansh Gupta" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+              </div>
+              <div>
+                <h3>Vansh Gupta</h3>
+                <div class="lead-meta">ECE &bull; 3rd Year</div>
+              </div>
+              <p>DSA | CP | Web Dev | Google Cloud | TEDx Operations Lead | Adhyaay Executive Coordinator</p>
+              <a class="linkedin-btn" href="https://www.linkedin.com/in/vansh-gupta9801" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
+            </article>
 
-        <article class="glass-card">
-          <div class="lead-head">
-            <div class="lead-avatar">EA</div>
-            <div>
-              <h3>Ekta Aakriti</h3>
-              <div class="lead-meta">CSE &bull; 2nd Year</div>
-            </div>
+            <article class="lead-card">
+              <div class="lead-photo-box">
+                <span>PD</span>
+                <img src="https://drive.google.com/thumbnail?id=1506gsfnZoSS83n_HRABpw4OJ795Puinx&sz=w500" alt="Priyam Kumar De" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+              </div>
+              <div>
+                <h3>Priyam Kumar De</h3>
+                <div class="lead-meta">MNC &bull; 2nd Year</div>
+              </div>
+              <p>AIC Club Member | Member of Netritva, Unnati Society | ML | DL | Adhyaay Nominee</p>
+              <a class="linkedin-btn" href="http://www.linkedin.com/in/priyam-kumar-de-435511302" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
+            </article>
+
+            <article class="lead-card">
+              <div class="lead-photo-box">
+                <span>EA</span>
+                <img src="https://drive.google.com/thumbnail?id=1s_O5NtYnigE2_a98BDMixaYyUgUKu8Ki&sz=w500" alt="Ekta Aakriti" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">
+              </div>
+              <div>
+                <h3>Ekta Aakriti</h3>
+                <div class="lead-meta">CSE &bull; 2nd Year</div>
+              </div>
+              <p>Adhyaay Girl&rsquo;s Nominee | JS - PR Unnati | CP | PyC Club member | Exploring AI-ML | Python | Learning CP and DSA</p>
+              <a class="linkedin-btn" href="https://www.linkedin.com/in/ekta-aakriti-bb341b338" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
+            </article>
           </div>
-          <p>Adhyaay Girl&rsquo;s Nominee | JS - PR Unnati | CP | PyC Club member | Exploring AI-ML | Python | Learning CP and DSA</p>
-          <a class="linkedin-btn" href="https://www.linkedin.com/in/ekta-aakriti-bb341b338" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &rarr;</a>
-        </article>
+        </div>
       </div>
     </section>
 
@@ -452,5 +656,97 @@
     </section>
   </main>
   <script src="./app-effects.js" defer></script>
+  <script>
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = document.querySelectorAll('.glass-card, .cta-banner');
+      revealEls.forEach((el, i) => {
+        el.setAttribute('data-reveal', '');
+        el.style.transitionDelay = `${(i % 3) * 70}ms`;
+      });
+
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // ScrollTrigger Horizontal Showcase for Leads & Nominees
+      const stage = document.getElementById('leads-stage');
+      const track = document.getElementById('leads-track');
+      const progress = document.getElementById('leads-progress');
+      const prevBtn = document.getElementById('leads-prev');
+      const nextBtn = document.getElementById('leads-next');
+      const cards = track ? Array.from(track.querySelectorAll('.lead-card')) : [];
+      if (!stage || !track) return;
+
+      let currentX = 0;
+      let targetX = 0;
+      let manualOffset = 0;
+
+      function updateScrollTarget() {
+        if (window.innerWidth <= 768) {
+          track.style.transform = '';
+          cards.forEach((c) => { c.style.transform = ''; });
+          return;
+        }
+        const rect = stage.getBoundingClientRect();
+        const scrollable = Math.max(1, stage.offsetHeight - window.innerHeight * 0.72);
+        const raw = Math.min(1, Math.max(0, -rect.top / scrollable));
+        const maxShift = Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
+        targetX = Math.min(maxShift, Math.max(0, raw * maxShift + manualOffset));
+        if (progress) {
+          progress.style.width = `${Math.max(14, (targetX / Math.max(1, maxShift)) * 100)}%`;
+        }
+      }
+
+      function animateTrack() {
+        if (window.innerWidth > 768 && !reduceMotion) {
+          currentX += (targetX - currentX) * 0.12;
+          track.style.transform = `translate3d(${-currentX.toFixed(2)}px, 0, 0)`;
+
+          // Subtle 3D focus tilt based on distance from center of viewport
+          const viewCenter = window.innerWidth * 0.5;
+          cards.forEach((card) => {
+            const r = card.getBoundingClientRect();
+            const cardCenter = r.left + r.width * 0.5;
+            const norm = Math.max(-1, Math.min(1, (cardCenter - viewCenter) / (window.innerWidth * 0.55)));
+            const scale = 1 - Math.abs(norm) * 0.045;
+            const rotY = norm * -6;
+            card.style.transform = `perspective(1000px) rotateY(${rotY.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+          });
+        }
+        requestAnimationFrame(animateTrack);
+      }
+
+      window.addEventListener('scroll', () => {
+        manualOffset = 0;
+        updateScrollTarget();
+      }, { passive: true });
+      window.addEventListener('resize', updateScrollTarget);
+
+      if (prevBtn && nextBtn) {
+        prevBtn.addEventListener('click', () => {
+          manualOffset -= 340;
+          updateScrollTarget();
+        });
+        nextBtn.addEventListener('click', () => {
+          manualOffset += 340;
+          updateScrollTarget();
+        });
+      }
+
+      updateScrollTarget();
+      if (!reduceMotion) requestAnimationFrame(animateTrack);
+    })();
+  </script>
 </body>
 </html>
