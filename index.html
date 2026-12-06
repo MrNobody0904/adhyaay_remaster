@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Adhyaay — IIIT Bhagalpur Study Hub</title>
+  <link rel="icon" type="image/png" href="./adhyaay-logo.png">
   <link rel="preload" as="image" href="./campus-footer.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -216,8 +217,10 @@
     }
 
     .brand-mark-sm {
-      width: 36px;
-      height: auto;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
       flex-shrink: 0;
     }
 
@@ -1102,10 +1105,11 @@
     }
 
     .brand-mark {
-      width: clamp(52px, 4.4vw, 70px);
-      height: auto;
+      width: clamp(60px, 4.8vw, 78px);
+      height: clamp(60px, 4.8vw, 78px);
+      border-radius: 50%;
+      object-fit: cover;
       flex-shrink: 0;
-      color: var(--ink);
     }
 
     .brand-name {
@@ -1380,13 +1384,7 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand-link" href="#top" aria-label="Adhyaay Home">
-        <svg class="brand-mark-sm" viewBox="0 0 96 120" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-          <ellipse cx="48" cy="60" rx="45" ry="57"/>
-          <path d="M48 88V46" stroke-linecap="round"/>
-          <path d="M48 58c-8-2-14-8-16-16 9 0 15 5 16 16Zm0 0c8-2 14-8 16-16-9 0-15 5-16 16Z"/>
-          <path d="M48 74c-9-2-15-8-17-17 10 0 16 6 17 17Zm0 0c9-2 15-8 17-17-10 0-16 6-17 17Z"/>
-          <path d="M48 46c-6-3-9-9-8-16 6 3 9 9 8 16Zm0 0c6-3 9-9 8-16-6 3-9 9-8 16Z"/>
-        </svg>
+        <img class="brand-mark-sm" src="./adhyaay-logo.png" alt="Adhyaay logo">
         <span class="brand-wordmark">Adhyaay</span>
       </a>
 
@@ -1518,14 +1516,7 @@
       <div class="footer-brand-row">
         <div>
           <div class="brand-lockup">
-            <svg class="brand-mark" viewBox="0 0 96 120" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <ellipse cx="48" cy="60" rx="45" ry="57"/>
-              <path d="M48 88V46" stroke-linecap="round"/>
-              <path d="M48 58c-8-2-14-8-16-16 9 0 15 5 16 16Zm0 0c8-2 14-8 16-16-9 0-15 5-16 16Z"/>
-              <path d="M48 74c-9-2-15-8-17-17 10 0 16 6 17 17Zm0 0c9-2 15-8 17-17-10 0-16 6-17 17Z"/>
-              <path d="M48 46c-6-3-9-9-8-16 6 3 9 9 8 16Zm0 0c6-3 9-9 8-16-6 3-9 9-8 16Z"/>
-              <path d="M30 44c-5 1-9-1-12-5 5-2 9-1 12 5Zm36 0c5 1 9-1 12-5-5-2-9-1-12 5Z"/>
-            </svg>
+            <img class="brand-mark" src="./adhyaay-logo.png" alt="Adhyaay logo">
             <h2 class="brand-name">Adhyaay</h2>
           </div>
           <p class="brand-blurb">Curated notes, previous-year papers, and study guides for IIIT Bhagalpur.</p>
