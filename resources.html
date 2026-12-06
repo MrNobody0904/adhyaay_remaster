@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources — Adhyaay IIIT Bhagalpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #114854;
+      --ink-soft: #1E5C68;
+      --ink-deep: #0B353E;
+      --cream: #EAE3DE;
+      --cream-light: #F7F3EF;
+      --glass-bg: rgba(248, 244, 240, .74);
+      --glass-bg-strong: rgba(248, 244, 240, .92);
+      --glass-border: rgba(17, 72, 84, .22);
+      --max: 1440px;
+      --fs-nav: clamp(.94rem, .5vw + .78rem, 1.05rem);
+    }
+
+    html[data-theme="dark"] {
+      --ink: #EAE3DE;
+      --ink-soft: #B9CED3;
+      --ink-deep: #FFFFFF;
+      --cream: #0D1F24;
+      --cream-light: #132B32;
+      --glass-bg: rgba(16, 42, 49, .78);
+      --glass-bg-strong: rgba(20, 52, 60, .94);
+      --glass-border: rgba(234, 227, 222, .22);
+    }
+    html[data-theme="dark"] .topbar { background: rgba(13, 31, 36, .84); border-bottom-color: rgba(234, 227, 222, .14); }
+    html[data-theme="dark"] .col-panel, html[data-theme="dark"] .modal-card { background: rgba(16, 40, 46, .95); }
+    html[data-theme="dark"] .link-list a, html[data-theme="dark"] .subject-card, html[data-theme="dark"] .sem-btn:not(.active), html[data-theme="dark"] .pill-btn:not(.active), html[data-theme="dark"] .modal-body {
+      background: rgba(18, 45, 52, .84); border-color: rgba(234, 227, 222, .2); color: var(--ink);
+    }
+    html[data-theme="dark"] .page-bg-img { filter: invert(.88) hue-rotate(175deg) saturate(.85) brightness(.86); }
+    html[data-theme="dark"] .page-backdrop::after { background: rgba(10, 26, 31, .68); }
+    .birds-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 42vh; pointer-events: none; z-index: 2; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--cream); }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', "Helvetica Neue", Arial, sans-serif;
+      font-size: var(--fs-nav);
+      line-height: 1.65;
+      overflow-x: hidden;
+      position: relative;
+      isolation: isolate;
+    }
+
+    .page-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: -10;
+      pointer-events: none;
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .page-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      pointer-events: none;
+    }
+
+    .page-backdrop::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(234, 227, 222, .62);
+      pointer-events: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-inline: max(clamp(1.25rem, 4vw, 4.5rem), env(safe-area-inset-left));
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(234, 227, 222, .78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(23, 90, 103, .12);
+    }
+
+    .topbar-inner {
+      display: grid;
+      align-items: center;
+      gap: clamp(.65rem, 1.5vw, 1.4rem);
+      grid-template-columns: auto repeat(4, minmax(120px, 1fr)) auto;
+      padding-block: .85rem;
+    }
+
+    .theme-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+      padding: .58rem .9rem; border-radius: 12px; border: 1px solid var(--glass-border);
+      background: var(--glass-bg); color: var(--ink); font-family: inherit; font-size: .84rem;
+      font-weight: 600; cursor: pointer; min-height: 42px;
+    }
+    .theme-btn svg { width: 16px; height: 16px; }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      text-decoration: none;
+      color: var(--ink);
+      margin-right: clamp(.5rem, 2vw, 2rem);
+    }
+
+    .brand-mark-sm { width: 36px; height: auto; flex-shrink: 0; }
+    .brand-wordmark {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(1.45rem, 1.8vw, 1.9rem);
+      line-height: 1;
+    }
+
+    .nav-dropdown { position: relative; }
+    .col-trigger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .6rem;
+      width: 100%;
+      padding: .62rem .95rem;
+      border-radius: 12px;
+      border: 1px solid rgba(23, 90, 103, .22);
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      font-family: inherit;
+      font-size: clamp(.82rem, .35vw + .72rem, .95rem);
+      font-weight: 600;
+      letter-spacing: .055em;
+      text-transform: uppercase;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all .22s ease;
+    }
+    .col-trigger svg { width: 15px; height: 15px; transition: transform .22s ease; }
+    .nav-dropdown:hover .col-trigger, .nav-dropdown:focus-within .col-trigger, .nav-dropdown.is-open .col-trigger {
+      background: var(--glass-bg-strong);
+      border-color: rgba(23, 90, 103, .42);
+      transform: translateY(-1px);
+    }
+    .nav-dropdown:hover .col-trigger svg, .nav-dropdown:focus-within .col-trigger svg, .nav-dropdown.is-open .col-trigger svg {
+      transform: rotate(180deg);
+    }
+
+    .col-panel {
+      position: absolute;
+      top: calc(100% + .55rem);
+      left: 0;
+      min-width: 100%;
+      width: max-content;
+      max-width: min(320px, 88vw);
+      padding: .75rem;
+      border-radius: 14px;
+      border: 1px solid rgba(23, 90, 103, .22);
+      background: rgba(234, 227, 222, .88);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 16px 36px rgba(23, 90, 103, .18);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px) scale(.98);
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      z-index: 40;
+    }
+    .col-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -.65rem; height: .65rem; }
+    .nav-dropdown:hover .col-panel, .nav-dropdown:focus-within .col-panel, .nav-dropdown.is-open .col-panel {
+      opacity: 1; visibility: visible; transform: translateY(0) scale(1); pointer-events: auto;
+    }
+
+    .link-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .42rem; }
+    .link-list a {
+      display: flex; align-items: center; padding: .5rem .85rem; border-radius: 9px;
+      border: 1px solid rgba(23, 90, 103, .14); background: rgba(255, 255, 255, .52);
+      color: var(--ink); font-weight: 500; font-size: .9em; text-decoration: none;
+    }
+    .link-list a:hover { background: rgba(255, 255, 255, .88); }
+
+    .section { padding-block: clamp(2.5rem, 5vh, 4rem); }
+    .section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 1.75rem; }
+    .section-eyebrow { font-size: .78rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 .35rem; }
+    .section-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: clamp(2rem, 3.5vw, 2.9rem); line-height: 1.12; margin: 0; }
+    .section-desc { margin: 0; max-width: 44ch; color: var(--ink-soft); font-size: .92rem; }
+
+    .semester-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: .75rem; margin-bottom: 1.5rem; }
+    .sem-btn {
+      text-align: left; padding: .85rem 1rem; border-radius: 14px; border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, .42); color: var(--ink); font-family: inherit; cursor: pointer; transition: all .2s ease;
+    }
+    .sem-btn:hover { background: rgba(255, 255, 255, .72); transform: translateY(-2px); }
+    .sem-btn.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+    .sem-btn-title { display: block; font-weight: 600; font-size: .95rem; }
+    .sem-btn-sub { display: block; font-size: .75rem; opacity: .8; margin-top: .15rem; }
+
+    .branch-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+    .branch-pills { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .pill-btn {
+      padding: .46rem 1rem; border-radius: 999px; border: 1px solid rgba(23, 90, 103, .22);
+      background: rgba(255, 255, 255, .45); color: var(--ink); font-family: inherit;
+      font-size: .84rem; font-weight: 600; cursor: pointer; transition: all .18s ease;
+    }
+    .pill-btn.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+    .subject-count { font-size: .85rem; color: var(--ink-soft); font-weight: 500; }
+
+    .subjects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 1rem; }
+    .subject-card {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; padding: 1.15rem 1.2rem;
+      border-radius: 16px; border: 1px solid var(--glass-border); background: rgba(248, 244, 240, .86);
+      backdrop-filter: blur(14px); text-align: left; color: var(--ink); font-family: inherit; cursor: pointer; transition: all .2s ease;
+    }
+    .subject-card:hover { transform: translateY(-3px); background: rgba(255, 255, 255, .82); border-color: rgba(23, 90, 103, .36); }
+    .subject-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+    .branch-tag { padding: .2rem .6rem; border-radius: 999px; background: rgba(23, 90, 103, .1); font-size: .72rem; font-weight: 600; text-transform: uppercase; }
+    .subject-name { margin: .35rem 0 0; font-weight: 600; font-size: 1.02rem; }
+    .subject-foot { display: flex; align-items: center; justify-content: space-between; font-size: .8rem; color: var(--ink-soft); padding-top: .65rem; border-top: 1px solid rgba(23, 90, 103, .1); }
+
+    .action-btn {
+      display: inline-flex; align-items: center; gap: .5rem; padding: .62rem 1.15rem; border-radius: 10px;
+      background: var(--ink); color: var(--cream); font-size: .86rem; font-weight: 500; text-decoration: none;
+    }
+    .action-btn:hover { background: var(--ink-deep); }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 100; background: rgba(15, 69, 79, .42); backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center; padding: 1.25rem;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card { width: 100%; max-width: 560px; border-radius: 20px; border: 1px solid rgba(23, 90, 103, .26); background: var(--cream-light); padding: 1.5rem; }
+    .modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+    .modal-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; margin: .25rem 0 0; }
+    .modal-close { border: 1px solid rgba(23, 90, 103, .22); background: rgba(255, 255, 255, .6); color: var(--ink); border-radius: 10px; width: 36px; height: 36px; font-size: 1.2rem; cursor: pointer; }
+    .modal-tabs { display: flex; gap: .5rem; margin-bottom: 1.15rem; }
+    .modal-body { padding: 1.1rem; border-radius: 14px; border: 1px solid rgba(23, 90, 103, .14); background: rgba(255, 255, 255, .6); }
+
+    @media (max-width: 1100px) {
+      .topbar-inner { grid-template-columns: 1fr 1fr; gap: .6rem; }
+      .brand-link { grid-column: 1 / 2; }
+      .theme-btn { grid-column: 2 / 3; grid-row: 1; justify-self: end; }
+      .col-panel { position: static; width: 100%; max-width: none; margin-top: .45rem; display: none; }
+      .nav-dropdown:hover .col-panel, .nav-dropdown:focus-within .col-panel, .nav-dropdown.is-open .col-panel { display: block; }
+    }
+    @media (max-width: 640px) {
+      .container { padding-inline: 1rem; }
+      .col-trigger { min-height: 44px; padding: .55rem .8rem; font-size: .78rem; }
+      .semester-strip { grid-template-columns: 1fr 1fr; }
+      .subjects-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true">
+    <img class="page-bg-img" src="./campus-footer.jpg" alt="">
+    <canvas class="birds-canvas" id="birds-canvas"></canvas>
+  </div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="./index.html" aria-label="Adhyaay Home">
+        <svg class="brand-mark-sm" viewBox="0 0 96 120" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <ellipse cx="48" cy="60" rx="45" ry="57"/>
+          <path d="M48 88V46" stroke-linecap="round"/>
+          <path d="M48 58c-8-2-14-8-16-16 9 0 15 5 16 16Zm0 0c8-2 14-8 16-16-9 0-15 5-16 16Z"/>
+          <path d="M48 74c-9-2-15-8-17-17 10 0 16 6 17 17Zm0 0c9-2 15-8 17-17-10 0-16 6-17 17Z"/>
+          <path d="M48 46c-6-3-9-9-8-16 6 3 9 9 8 16Zm0 0c6-3 9-9 8-16-6 3-9 9-8 16Z"/>
+        </svg>
+        <span class="brand-wordmark">Adhyaay</span>
+      </a>
+
+      <nav class="nav-dropdown" aria-label="Resources">
+        <button class="col-trigger" type="button" aria-expanded="false"><span>Resources</span></button>
+        <div class="col-panel">
+          <ul class="link-list">
+            <li><a href="./resources.html">PYQ &amp; Notes</a></li>
+            <li><a href="./resources.html#lab-manual">Lab Manual</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <nav class="nav-dropdown" aria-label="Branches">
+        <button class="col-trigger" type="button" aria-expanded="false"><span>Branches</span></button>
+        <div class="col-panel">
+          <ul class="link-list">
+            <li><a href="./resources.html?branch=cse" data-branch="cse">CS</a></li>
+            <li><a href="./resources.html?branch=mnc" data-branch="mnc">MNC</a></li>
+            <li><a href="./resources.html?branch=mae" data-branch="mae">Mechatronics</a></li>
+            <li><a href="./resources.html?branch=ece" data-branch="ece">ECE</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <nav class="nav-dropdown" aria-label="Community">
+        <button class="col-trigger" type="button" aria-expanded="false"><span>Community</span></button>
+        <div class="col-panel">
+          <ul class="link-list">
+            <li><a href="./mentors.html">Mentor</a></li>
+            <li><a href="./about.html">About Adhyaay</a></li>
+            <li><a href="./about.html#contribute">Contributor</a></li>
+            <li><a href="./index.html#founder-message">Message from the Founder</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="nav-dropdown">
+        <a class="col-trigger" href="./index.html" style="text-decoration:none;justify-content:center;">&larr; Home</a>
+      </div>
+
+      <button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <span>Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section container" id="pyq-notes">
+    <div class="section-head">
+      <div>
+        <p class="section-eyebrow">Academic Explorer</p>
+        <h1 class="section-title">Semesters &amp; Subjects</h1>
+      </div>
+      <p class="section-desc">Select your semester and branch to open verified Google Drive folders for Previous Year Questions and Lecture Notes.</p>
+    </div>
+
+    <div class="semester-strip" id="semester-strip" role="tablist" aria-label="Semesters"></div>
+
+    <div class="branch-bar" id="lab-manual">
+      <div class="branch-pills" id="branch-pills" role="group" aria-label="Filter by branch">
+        <button class="pill-btn active" type="button" data-branch="all">All Branches</button>
+        <button class="pill-btn" type="button" data-branch="cse">CS (CSE)</button>
+        <button class="pill-btn" type="button" data-branch="ece">ECE</button>
+        <button class="pill-btn" type="button" data-branch="mnc">MNC</button>
+        <button class="pill-btn" type="button" data-branch="mae">Mechatronics (MAE)</button>
+      </div>
+      <span class="subject-count" id="subject-count"></span>
+    </div>
+
+    <div class="subjects-grid" id="subjects-grid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="subject-modal" role="dialog" aria-modal="true" aria-labelledby="modal-subject-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="branch-tag" id="modal-branch-tag"></span>
+          <h3 class="modal-title" id="modal-subject-title">Subject</h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-tabs" role="tablist">
+        <button class="pill-btn active" type="button" data-mtab="pyqs">Previous Year Papers (PYQs)</button>
+        <button class="pill-btn" type="button" data-mtab="notes">Lecture Notes</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app-effects.js" defer></script>
+  <script>
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      let pyqData = { semesters: [] };
+      let selectedSem = parseInt(params.get('sem') || '1', 10);
+      let selectedBranch = (params.get('branch') || 'all').toLowerCase();
+      let activeModalSubject = null;
+      let activeModalTab = 'pyqs';
+
+      const semesterStrip = document.getElementById('semester-strip');
+      const subjectsGrid = document.getElementById('subjects-grid');
+      const subjectCount = document.getElementById('subject-count');
+      const branchPills = document.querySelectorAll('#branch-pills .pill-btn');
+
+      function getDriveFolderUrl(folderId) {
+        if (!folderId || folderId.startsWith('placeholder')) return null;
+        return `https://drive.google.com/drive/folders/${folderId}`;
+      }
+
+      function renderSemesters() {
+        semesterStrip.innerHTML = '';
+        pyqData.semesters.forEach((sem) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `sem-btn${sem.semester_number === selectedSem ? ' active' : ''}`;
+          btn.innerHTML = `<span class="sem-btn-title">${sem.title}</span><span class="sem-btn-sub">${sem.description}</span>`;
+          btn.addEventListener('click', () => {
+            selectedSem = sem.semester_number;
+            renderSemesters();
+            renderSubjects();
+          });
+          semesterStrip.appendChild(btn);
+        });
+      }
+
+      function renderSubjects() {
+        const sem = pyqData.semesters.find((s) => s.semester_number === selectedSem);
+        if (!sem) return;
+        const filtered = sem.subjects.filter((sub) => selectedBranch === 'all' || (sub.branch || '').toLowerCase() === selectedBranch);
+        subjectCount.textContent = `${filtered.length} subject${filtered.length === 1 ? '' : 's'} in Semester ${selectedSem}`;
+        subjectsGrid.innerHTML = '';
+        if (filtered.length === 0) {
+          subjectsGrid.innerHTML = `<p style="color:var(--ink-soft);">No subjects found for this branch in Semester ${selectedSem}.</p>`;
+          return;
+        }
+        filtered.forEach((sub) => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'subject-card';
+          card.innerHTML = `
+            <div>
+              <div class="subject-top">
+                <span class="branch-tag">${(sub.branch || 'COMMON').toUpperCase()}</span>
+                <span style="font-size:.76rem;color:var(--ink-soft);">${sub.code || 'Core'}</span>
+              </div>
+              <h3 class="subject-name">${sub.name}</h3>
+            </div>
+            <div class="subject-foot"><span>PYQs • Notes</span><span>Open &rarr;</span></div>
+          `;
+          card.addEventListener('click', () => openSubjectModal(sub, sem.semester_number));
+          subjectsGrid.appendChild(card);
+        });
+      }
+
+      const modal = document.getElementById('subject-modal');
+      const modalTitle = document.getElementById('modal-subject-title');
+      const modalBranch = document.getElementById('modal-branch-tag');
+      const modalBody = document.getElementById('modal-body');
+      const modalTabs = document.querySelectorAll('[data-mtab]');
+
+      function renderModalBody() {
+        if (!activeModalSubject) return;
+        const folderId = activeModalTab === 'pyqs'
+          ? (activeModalSubject.pyqs_folder_id || activeModalSubject.folder_id)
+          : (activeModalSubject.notes_folder_id || activeModalSubject.folder_id);
+        const url = getDriveFolderUrl(folderId);
+        const label = activeModalTab === 'pyqs' ? 'Previous Year Question Papers' : 'Lecture Notes';
+        if (!url) {
+          modalBody.innerHTML = `<p style="margin:0;color:var(--ink-soft);">No ${label.toLowerCase()} folder linked yet.</p>`;
+          return;
+        }
+        modalBody.innerHTML = `
+          <p style="margin:0 0 1rem;font-size:.92rem;">Access the verified Google Drive folder for <strong>${activeModalSubject.name}</strong> (${label}).</p>
+          <a class="action-btn" href="${url}" target="_blank" rel="noopener noreferrer">Open ${activeModalTab === 'pyqs' ? 'PYQs' : 'Notes'} in Google Drive &rarr;</a>
+        `;
+      }
+
+      function openSubjectModal(sub, semNum) {
+        activeModalSubject = sub;
+        activeModalTab = 'pyqs';
+        modalBranch.textContent = `Semester ${semNum} • ${(sub.branch || 'COMMON').toUpperCase()}`;
+        modalTitle.textContent = sub.name;
+        modalTabs.forEach((t) => t.classList.toggle('active', t.dataset.mtab === 'pyqs'));
+        renderModalBody();
+        modal.classList.add('open');
+      }
+
+      document.getElementById('modal-close').addEventListener('click', () => modal.classList.remove('open'));
+      modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+      modalTabs.forEach((t) => t.addEventListener('click', () => {
+        activeModalTab = t.dataset.mtab;
+        modalTabs.forEach((o) => o.classList.toggle('active', o === t));
+        renderModalBody();
+      }));
+
+      function setBranchFilter(branch) {
+        selectedBranch = branch;
+        branchPills.forEach((p) => p.classList.toggle('active', p.dataset.branch === branch));
+        renderSubjects();
+      }
+      branchPills.forEach((p) => p.addEventListener('click', () => setBranchFilter(p.dataset.branch)));
+
+      fetch('./data/pyq-data.json').then((r) => r.json()).then((pyq) => {
+        pyqData = pyq;
+        renderSemesters();
+        setBranchFilter(selectedBranch);
+      });
+    })();
+  </script>
+</body>
+</html>

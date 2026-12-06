@@ -1,0 +1,1417 @@
+{
+  "semesters": [
+    {
+      "semester_number": 1,
+      "title": "Semester 1",
+      "description": "First year, Odd Semester",
+      "folder_id": "1zvd98XPKIovfV8q88ZB-jsanWIxPm0Hk",
+      "subjects": [
+        {
+          "slug": "abstract-algebra",
+          "code": "",
+          "name": "Abstract Algebra",
+          "folder_id": "12bezFCPLy_tzy6dCq1ODFsw2yuRe44n9",
+          "pyqs_folder_id": "1LAocJc1Mbgm4ph8AO2uTlaqM5YrDzy2T",
+          "notes_folder_id": "1MRZmQtjATr6f08bl1B_0OUpFJwe1Kazp",
+          "branch": "mnc"
+        },
+        {
+          "slug": "basic-electrical-eng",
+          "code": "",
+          "name": "Basic Electrical eng",
+          "folder_id": "1LIETg5036Maqm3LoNY0RbXdYB5Q6LrxI",
+          "pyqs_folder_id": "1_H87EppnWfUvOrw5nl0SYzv3G8VHo50t",
+          "notes_folder_id": "1uxVErmnZdND4EYlE82ff4HPr6VdkTOOm",
+          "branch": "mae"
+        },
+        {
+          "slug": "basic-electrical-engineering",
+          "code": "",
+          "name": "Basic Electrical Engineering",
+          "folder_id": "1F6eFpHqMM6EZhExVuW0a3Vp0vEAwZcWx",
+          "pyqs_folder_id": "1jag5nkUuxtHAy0qoPuEaGX-DQB1vGuOR",
+          "notes_folder_id": "1rUknA9IHDeLEpDdGdPcpTwSFtq3_L0Bo",
+          "branch": "ece"
+        },
+        {
+          "slug": "basic-electrical-science",
+          "code": "",
+          "name": "Basic Electrical Science",
+          "folder_id": "1-XDrE-_wHFig_ok4FotNalGjPYR0uFL8",
+          "pyqs_folder_id": "1ue5BV5cwPDRN_3FsgtsOKrOJ-ZAE5ue-",
+          "notes_folder_id": "17pLoQ-DMFF-OfZ5ubWpD9xDvJN72UiiY",
+          "branch": "cse"
+        },
+        {
+          "slug": "books",
+          "code": "",
+          "name": "BOOKS",
+          "folder_id": "1z0FtjRRhdJPJRCUrLJ1ZE_qWEzFFZIW4",
+          "pyqs_folder_id": "1z0FtjRRhdJPJRCUrLJ1ZE_qWEzFFZIW4",
+          "notes_folder_id": "1z0FtjRRhdJPJRCUrLJ1ZE_qWEzFFZIW4",
+          "branch": "mae"
+        },
+        {
+          "slug": "c-programming",
+          "code": "",
+          "name": "C programming",
+          "folder_id": "1be_GGUs5zd6Sd_kn3kcHBsoY6rjg77Oq",
+          "pyqs_folder_id": "1oAdvr0hegUY36vyeRIaiLJVqAI6e-tE5",
+          "notes_folder_id": "1Ksor7sZ5irt6bPXRmj52Zga-uz50muEm",
+          "branch": "cse"
+        },
+        {
+          "slug": "computer-programming",
+          "code": "",
+          "name": "Computer Programming",
+          "folder_id": "15m4UmaueLZIXk3YzFaD6WlRI9hHDEHeS",
+          "pyqs_folder_id": "1vH4OWwtJFhrjEWSq0ZbcfT3jVKeUJGI6",
+          "notes_folder_id": "11sFd2-uIEVzRHiMnHGXBuapuLMR44XUy",
+          "branch": "ece"
+        },
+        {
+          "slug": "computer-programming",
+          "code": "",
+          "name": "Computer Programming",
+          "folder_id": "1KszwSuvLdbd2PLGhHh955xEH6S2I72dx",
+          "pyqs_folder_id": "1XwqU9Sb1sKyoXSvFXXqtbHOZiQauXQd3",
+          "notes_folder_id": "1Pz9dP5PAg0TfauT3IF0DKrHfH2y0N4-H",
+          "branch": "mae"
+        },
+        {
+          "slug": "computer-programming",
+          "code": "",
+          "name": "Computer Programming",
+          "folder_id": "1OA8fzOYYc32YyimlZZtgso2AGsgLJ7cG",
+          "pyqs_folder_id": "1Cngen-JtuBvBM6tFhxlfVEu06DicNX8r",
+          "notes_folder_id": "1_LC7UgU-FmzUwdzd8hIy34ZZKuXBSEKm",
+          "branch": "mnc"
+        },
+        {
+          "slug": "electronics-workshop",
+          "code": "",
+          "name": "Electronics Workshop",
+          "folder_id": "10vFe9ziHZYWLiA0XqqRxWQ4BHlDEYSZb",
+          "pyqs_folder_id": "1UjTP58K-gOdV57qfqCoWsPw7nJZhk5xO",
+          "notes_folder_id": "1RHnn0OEf3__ypJwVvts0k1SyuU-ClJwN",
+          "branch": "ece"
+        },
+        {
+          "slug": "eng-graphics",
+          "code": "",
+          "name": "Eng Graphics",
+          "folder_id": "1Ua1mUidmpqSr1g42Ze4isAj5VXRS0sT2",
+          "pyqs_folder_id": "16mcX-xSaqB-nBlUrwHP1n-XYgG7aZV1O",
+          "notes_folder_id": "11xX9cGIFEjgu1lL9LsoedfR4M67lOcAz",
+          "branch": "mae"
+        },
+        {
+          "slug": "eng-materials",
+          "code": "",
+          "name": "Eng Materials",
+          "folder_id": "1x53NEriDXpHIY7HGm5lFSyjCI-aFqocO",
+          "pyqs_folder_id": "1z2eayBVhF2a_qk3krSN1tBdUYB20IPLl",
+          "notes_folder_id": "1zD71bWGb_UNg_NjXZhXYN7xpRh84QV9O",
+          "branch": "mae"
+        },
+        {
+          "slug": "eng-mathematics",
+          "code": "",
+          "name": "ENG MATHEMATICS",
+          "folder_id": "1lRuC8XabAUtBCim670zfa8H8mb-bvjp6",
+          "pyqs_folder_id": "1UmHor6PK5oj7hJKVHIQ0xxiYQRkr5WNS",
+          "notes_folder_id": "1lI5_7xEOV1FOU-Og8o04u5lp378Jv1uD",
+          "branch": "mae"
+        },
+        {
+          "slug": "eng-maths-1",
+          "code": "",
+          "name": "ENG MATHS 1",
+          "folder_id": "1lZdplLWD9YGrJnCFpofbX9MvDCA6ASJ_",
+          "pyqs_folder_id": "1HHcyz6hbVTqVeg8VQvyWCNRMWOske-vr",
+          "notes_folder_id": "1YSoBj_qqGqFuDsVASvFvdLzw-zM1TViL",
+          "branch": "cse"
+        },
+        {
+          "slug": "engineering-mathematics",
+          "code": "",
+          "name": "Engineering Mathematics",
+          "folder_id": "1Hveij8jweE_54jSjrwYfXuEhQrlGXveg",
+          "pyqs_folder_id": "1ELM5KH-p26kgT2GwbuvH_MiMfUR7K4q1",
+          "notes_folder_id": "1n63Nc07XT77NFNZnRBQOqJc0qgubFS2A",
+          "branch": "ece"
+        },
+        {
+          "slug": "hs",
+          "code": "",
+          "name": "HS",
+          "folder_id": "1_JPkT8ArgSii3kCaDCcwxApvYufQIumx",
+          "pyqs_folder_id": "1eWIafluska7-ksjS4EFIm9WbeGHrBcKY",
+          "notes_folder_id": "1dQKssWaLBCrc0nTtgAU7nIbk3zFQOZCm",
+          "branch": "cse"
+        },
+        {
+          "slug": "hybrid-and-electrical-vehicle",
+          "code": "",
+          "name": "Hybrid and Electrical Vehicle",
+          "folder_id": "1Tj4SYzS_bQLNNpW4fWg6hq3K5QxjCaHP",
+          "pyqs_folder_id": "14DuwlRLWJZJ1pOE3gs_ihO4FeAz0W341",
+          "notes_folder_id": "1WLl1nYN3pMGnqFwkNdUaPUB3hNIMaz0s",
+          "branch": "mae"
+        },
+        {
+          "slug": "it-workshop",
+          "code": "",
+          "name": "IT Workshop",
+          "folder_id": "1hMoWcInzAAmrj9JZK3P96ya25-0RNcmb",
+          "pyqs_folder_id": "1puWdkrrMV44O5WFhJMMeGmi4OyeW0RYi",
+          "notes_folder_id": "1y0d5TU_TvqFZdfaMLqhsOi83ixJfbq8r",
+          "branch": "mnc"
+        },
+        {
+          "slug": "linear-algebra",
+          "code": "",
+          "name": "Linear Algebra",
+          "folder_id": "1SA_hXr2zIJz0yKIoEEIm5Ss60pmUsMx9",
+          "pyqs_folder_id": "1LESzDk0LdzOSwk_d9NPuppXAyXi_Nw_l",
+          "notes_folder_id": "1Xs22AsU_KAFIBcHRxqeEg9scY1S79IOX",
+          "branch": "mnc"
+        },
+        {
+          "slug": "mechanical-workshop",
+          "code": "",
+          "name": "Mechanical Workshop",
+          "folder_id": "1r1OWjH0r88G9v2GEVt-hpg0hTboDLJXc",
+          "pyqs_folder_id": "1ECLqHdd9jff8VHcEiOKWFEPFghSsQXIE",
+          "notes_folder_id": "1yQeWcz_pMqvx0rIfTWyHhAjiFyshC_JZ",
+          "branch": "mae"
+        },
+        {
+          "slug": "pyqs",
+          "code": "",
+          "name": "pyqs",
+          "folder_id": "18x6NcQTtNzHxFdNGw_NnZK4ummu8ldkZ",
+          "pyqs_folder_id": "18x6NcQTtNzHxFdNGw_NnZK4ummu8ldkZ",
+          "notes_folder_id": "18x6NcQTtNzHxFdNGw_NnZK4ummu8ldkZ",
+          "branch": "mae"
+        },
+        {
+          "slug": "real-analysis",
+          "code": "",
+          "name": "Real Analysis",
+          "folder_id": "1KWs9Pxjrk3Cm5HvqkmVXu4l-siheZsjj",
+          "pyqs_folder_id": "1-CuyFtpyAqTN7z9MPf8S8uWB7Fysl-xd",
+          "notes_folder_id": "1-wJ7xoZJ8whVacr973cX4jWxEYBDsnn4",
+          "branch": "mnc"
+        },
+        {
+          "slug": "semiconductor",
+          "code": "",
+          "name": "SEMICONDUCTOR",
+          "folder_id": "1svbAahciVfnibSSjEiky1x5Is6VSxp7I",
+          "pyqs_folder_id": "1Tm1JwdCnEtMqxAl64jtvJ1TWqlW_SWRT",
+          "notes_folder_id": "1f4mBD5nldrympuJf1Dn8xeOFTQMBaTER",
+          "branch": "cse"
+        },
+        {
+          "slug": "semiconductor-manufacturing",
+          "code": "",
+          "name": "Semiconductor Manufacturing",
+          "folder_id": "1PudZ8tjyJgbPRDfyE6VfYefoP7dyY7b_",
+          "pyqs_folder_id": "1P_ShYt6JKD9fPFXlxOuzAEcYyWiXPDc6",
+          "notes_folder_id": "1ALFUReiAeXGSuxcc7Di8V93-WOX49-P7",
+          "branch": "ece"
+        },
+        {
+          "slug": "vac-1",
+          "code": "",
+          "name": "VAC-1",
+          "folder_id": "11W74F8mNFca77wH9_odKnsd76abnCz6Q",
+          "pyqs_folder_id": "11W74F8mNFca77wH9_odKnsd76abnCz6Q",
+          "notes_folder_id": "11W74F8mNFca77wH9_odKnsd76abnCz6Q",
+          "branch": "ece"
+        }
+      ]
+    },
+    {
+      "semester_number": 2,
+      "title": "Semester 2",
+      "description": "First year, Even Semester",
+      "folder_id": "1TXXxVWxXYfo8Yf21M-9gHxzwzRwqYepX",
+      "subjects": [
+        {
+          "slug": "basic-electronics",
+          "code": "",
+          "name": "Basic electronics",
+          "folder_id": "1NHGLxvKgyKd4m0CvH1h6R_dqBINm_52t",
+          "pyqs_folder_id": "1646sBJR-8H3--d3KiA1NfPzTx3Ki1XjA",
+          "notes_folder_id": "1jcN_H0oR4m2nwsShRjacBAwF76Q0GRVb",
+          "branch": "cse"
+        },
+        {
+          "slug": "books",
+          "code": "",
+          "name": "BOOKS",
+          "folder_id": "1OeixjqQpVFznqXjErg6SVDSItHZLBLkR",
+          "pyqs_folder_id": "1OeixjqQpVFznqXjErg6SVDSItHZLBLkR",
+          "notes_folder_id": "1OeixjqQpVFznqXjErg6SVDSItHZLBLkR",
+          "branch": "mae"
+        },
+        {
+          "slug": "data-structure",
+          "code": "",
+          "name": "Data Structure",
+          "folder_id": "1KgrmAoK03gIH77sIdik73ysibWbuSZE4",
+          "pyqs_folder_id": "135bSyDHbxr5ngVh6QVK_rjy1lUmHkNRW",
+          "notes_folder_id": "1f8J2gAiXognSaU62k54hSvnESwwjR5sA",
+          "branch": "cse"
+        },
+        {
+          "slug": "data-structure-and-algo",
+          "code": "",
+          "name": "DATA STRUCTURE AND ALGO",
+          "folder_id": "1L0Xnn1KBxeU2Ib8B1vwzLFXeew6i4-Sn",
+          "pyqs_folder_id": "1I2LAhygYLqo_VZGmKqM5okuzKrzXoz6q",
+          "notes_folder_id": "1OUue_cc4UHBVI0Oxf99mrOwKvIByBec9",
+          "branch": "mae"
+        },
+        {
+          "slug": "data-structures",
+          "code": "",
+          "name": "DATA STRUCTURES",
+          "folder_id": "1KUvjKfczMhQmllsxXDaiW6HTq3ERH6j9",
+          "pyqs_folder_id": "10sIOfK2a2GFniINKMhvEnlbFleecEWrD",
+          "notes_folder_id": "1pfBauqH8qahygMQ0dy8D5VKmAbwtYsOs",
+          "branch": "ece"
+        },
+        {
+          "slug": "data-structures-and-algorithm",
+          "code": "",
+          "name": "Data Structures and Algorithm",
+          "folder_id": "1ph9qWNRJuJ6XeO9fAQxI4Vfl7WjnUtmi",
+          "pyqs_folder_id": "1mww6PK55nhVvMZPnZIKBq2I1RhgvZce6",
+          "notes_folder_id": "1_vxcXrhhqtCzvx0yhqYwPyoQvTSZR4hZ",
+          "branch": "mnc"
+        },
+        {
+          "slug": "digital-design",
+          "code": "",
+          "name": "Digital Design",
+          "folder_id": "1hPTuInQ-XK8YZuGHprDBwpN1iyCbjXun",
+          "pyqs_folder_id": "1qvSjyRxMJxYLxJW37E16muJ8OiSxEh6O",
+          "notes_folder_id": "1eHR0pmi7w2sAcCfdVNf78VrsIdTmY00k",
+          "branch": "mnc"
+        },
+        {
+          "slug": "digital-design",
+          "code": "",
+          "name": "DIGITAL DESIGN",
+          "folder_id": "1nKqEpT8jdW0i0plR25GCz53JejwJTkxi",
+          "pyqs_folder_id": "1ywbTH2KMcJ1IFdqCAVcIcFuGU0v68u13",
+          "notes_folder_id": "1rw45saqueUaBXAmk3hXxfz-hw66DnJtl",
+          "branch": "ece"
+        },
+        {
+          "slug": "digital-logic",
+          "code": "",
+          "name": "Digital Logic",
+          "folder_id": "1oEJvhE2xrUjXX72AnMv_wd-TVBaddCdM",
+          "pyqs_folder_id": "1NI4obaroK9BTUbHP8vNgj8v2PWdbmMOR",
+          "notes_folder_id": "1xJY4t7fy7jHQ-mwzRoPabbT7WfgL-Kx9",
+          "branch": "cse"
+        },
+        {
+          "slug": "digital-signal-processing",
+          "code": "",
+          "name": "Digital signal processing",
+          "folder_id": "1T-enFojTdfRYjpurK4ogbkzAwwOKvG8T",
+          "pyqs_folder_id": "19iPVLTySp2M0HB4YfcrhOrTivSDBXsKV",
+          "notes_folder_id": "1_MHEDYlgLWSIJpiwYYMdqNHohAXMb2d2",
+          "branch": "cse"
+        },
+        {
+          "slug": "digital-signal-processing",
+          "code": "",
+          "name": "DIGITAL SIGNAL PROCESSING",
+          "folder_id": "1Iq8RRDvMX9sfJizQH4hIrZAjxwdueW31",
+          "pyqs_folder_id": "1SHltfAkbaWdRLIqJdUjPptAA5elEiGuq",
+          "notes_folder_id": "1wWyuwshledy98UP3NNpjkEqZTegux2bH",
+          "branch": "mnc"
+        },
+        {
+          "slug": "digital-signal-processing",
+          "code": "",
+          "name": "DIGITAL SIGNAL PROCESSING",
+          "folder_id": "1Jd0h4AynGVw0zFqaFzF-U_wsCONkj4zu",
+          "pyqs_folder_id": "1DErcDAPrlUJ7iDKZTNvPlO-K6G6864HR",
+          "notes_folder_id": "1qBV8xCHZzGDFEx8e2ynN4oAstQqW1Rfq",
+          "branch": "ece"
+        },
+        {
+          "slug": "digital-systems",
+          "code": "",
+          "name": "DIGITAL SYSTEMS",
+          "folder_id": "1-Xm3trJzT2v3a-ckXxqcU6wNGmyILn6r",
+          "pyqs_folder_id": "1mXK_UjfLi9B18Qz6hqHO96ua2O2iCn0U",
+          "notes_folder_id": "1gNjO_HSaBE7_tB1kf2GB_FAnwt8yWsyp",
+          "branch": "mae"
+        },
+        {
+          "slug": "eng-maths-2",
+          "code": "",
+          "name": "ENG MATHS 2",
+          "folder_id": "1kcT4fSvShmgXXD0Cf28hlBr_pZ2IlGz9",
+          "pyqs_folder_id": "1kcVPukvjQj0uLstErN59l8wH7RoMzKr1",
+          "notes_folder_id": "1qPLqOhFxRnJv07dr6l5K6U-Afn71I1DA",
+          "branch": "mae"
+        },
+        {
+          "slug": "eng-mechanics",
+          "code": "",
+          "name": "ENG MECHANICS",
+          "folder_id": "1ikvG05rOn2FVjxOrm4b4v2Xrd5czXdBR",
+          "pyqs_folder_id": "1K-Oj3chLLF5npBUZvpWPaAy-ZmGE731O",
+          "notes_folder_id": "1lJTWyLBtttVsvlyv3-NZOjjzPQ1JDZMI",
+          "branch": "mae"
+        },
+        {
+          "slug": "mathematics-2",
+          "code": "",
+          "name": "Mathematics 2",
+          "folder_id": "1d1k8-UGpWDpBlMSgDS7iNU27wdx08OGm",
+          "pyqs_folder_id": "1wBc_KI5lA5_Y3UP3Hb1b6ucZ-ia16JAy",
+          "notes_folder_id": "1CB4e_1_nJy8r66VekPiTskjxIXPECRUh",
+          "branch": "mnc"
+        },
+        {
+          "slug": "mathematics-2",
+          "code": "",
+          "name": "MATHEMATICS 2",
+          "folder_id": "1O2cK7kSHrNCLAS0GOcj5wI2AF-R6WUDF",
+          "pyqs_folder_id": "1XXy9_6LeVosFdCtEsHdH98aoEnY7kZLs",
+          "notes_folder_id": "1z4KY827L8NfnwjgL62DYeiYkfkksQNU6",
+          "branch": "ece"
+        },
+        {
+          "slug": "maths-2",
+          "code": "",
+          "name": "MATHS -2",
+          "folder_id": "1QdgrtKSt28Vav4nUTwwKNwg8fDrSb6AJ",
+          "pyqs_folder_id": "1-EMzzux5hvQREQb-blDmy9mP_9KScIDv",
+          "notes_folder_id": "1TURAUajhoIBbSVNKZe6lxou_LaGD3gAp",
+          "branch": "cse"
+        },
+        {
+          "slug": "pyq-2021-25",
+          "code": "",
+          "name": "pyq 2021-25",
+          "folder_id": "1lk-br1t3kuHzgXU8tuy4zfjn-hmshNYy",
+          "pyqs_folder_id": "1lk-br1t3kuHzgXU8tuy4zfjn-hmshNYy",
+          "notes_folder_id": "1lk-br1t3kuHzgXU8tuy4zfjn-hmshNYy",
+          "branch": "mae"
+        },
+        {
+          "slug": "pyqs",
+          "code": "",
+          "name": "PYQS",
+          "folder_id": "1aXE6KQ4pnOFz_ddWmu_oy8IC7OAzOCXd",
+          "pyqs_folder_id": "1aXE6KQ4pnOFz_ddWmu_oy8IC7OAzOCXd",
+          "notes_folder_id": "1aXE6KQ4pnOFz_ddWmu_oy8IC7OAzOCXd",
+          "branch": "cse"
+        },
+        {
+          "slug": "sem-2-pyqs-2026",
+          "code": "",
+          "name": "sem 2 pyqs 2026",
+          "folder_id": "1ifYVSNCZfrDHSowHyBtfYsxvbWhjY1tB",
+          "pyqs_folder_id": "1ifYVSNCZfrDHSowHyBtfYsxvbWhjY1tB",
+          "notes_folder_id": "1ifYVSNCZfrDHSowHyBtfYsxvbWhjY1tB",
+          "branch": "mae"
+        },
+        {
+          "slug": "sem-2-pyqs-2027",
+          "code": "",
+          "name": "sem 2 pyqs 2027",
+          "folder_id": "1xshYlZnHuFap9b_cMMxkNFlF2b87wKND",
+          "pyqs_folder_id": "1xshYlZnHuFap9b_cMMxkNFlF2b87wKND",
+          "notes_folder_id": "1xshYlZnHuFap9b_cMMxkNFlF2b87wKND",
+          "branch": "mae"
+        },
+        {
+          "slug": "semiconductor",
+          "code": "",
+          "name": "Semiconductor",
+          "folder_id": "1reue3HgBp_NyfdTT6lj9M2DGSl4V_KTI",
+          "pyqs_folder_id": "1RQxuYpE8UIZ2mqWY_AMg4lXzOuaxPTW-",
+          "notes_folder_id": "1c5DS3vPEWrikQpESpLmJiNz5Js1sZQEQ",
+          "branch": "mnc"
+        },
+        {
+          "slug": "semiconductor",
+          "code": "",
+          "name": "Semiconductor",
+          "folder_id": "1nnF1FEmuLkCsOODnhnumunr91pr5FF5L",
+          "pyqs_folder_id": "1slIlsX3itVPGAMXHzMlENQoB_oxO1sD6",
+          "notes_folder_id": "1UOxmJ_A6vvYd0-2XriB8jLZ23uzxkY7z",
+          "branch": "ece"
+        }
+      ]
+    },
+    {
+      "semester_number": 3,
+      "title": "Semester 3",
+      "description": "Second year, Odd Semester",
+      "folder_id": "1CbUCepwRGYqoTNQEqmGUxzTWjCDiQZRb",
+      "subjects": [
+        {
+          "slug": "3-sem-2022-26-pyqs",
+          "code": "",
+          "name": "3 sem 2022-26 pyqs",
+          "folder_id": "1BMl1I-BVyBZSPXY_4mY7UHB4O_kwIlfJ",
+          "pyqs_folder_id": "1BMl1I-BVyBZSPXY_4mY7UHB4O_kwIlfJ",
+          "notes_folder_id": "1BMl1I-BVyBZSPXY_4mY7UHB4O_kwIlfJ",
+          "branch": "mae"
+        },
+        {
+          "slug": "analog-communication",
+          "code": "",
+          "name": "Analog Communication",
+          "folder_id": "1hZ0g8JmuNjT2Ja0J2-BGhLxBFRcCWs6B",
+          "pyqs_folder_id": "1Yd4XOCufB_rsiRo3rw0M2Mo1h4JPZm_N",
+          "notes_folder_id": "1q1UsDUBHjFK8smez_d0WGVXgMDocmjTY",
+          "branch": "ece"
+        },
+        {
+          "slug": "analog-integrated-ckt",
+          "code": "",
+          "name": "Analog Integrated ckt",
+          "folder_id": "1O6NrQWhiNNGqakKHw0VxxPoxhqKOYH5u",
+          "pyqs_folder_id": "1Z6dXJbG-2Mthh26otQSrIhRjxHVx83eS",
+          "notes_folder_id": "1snrZEgJGcqLbXQ0dM-DnpGWQpDJHADAt",
+          "branch": "ece"
+        },
+        {
+          "slug": "coa",
+          "code": "",
+          "name": "COA",
+          "folder_id": "1Y5cGFGOc8ssimE8oajm2Fsrop1RrTknd",
+          "pyqs_folder_id": "1xXlbXqifl4a3PlFqlz_YUnkSEEt_MaNi",
+          "notes_folder_id": "1Mp6qp05UIVnSSGELbX1UZBK2w5ihMU83",
+          "branch": "mae"
+        },
+        {
+          "slug": "coa",
+          "code": "",
+          "name": "COA",
+          "folder_id": "1DpShWWWiZ2RkGitYfeTeTlRIHvntohsM",
+          "pyqs_folder_id": "1tdjKx2RVB0Mg5ifXnzRE2myjjnRguqi0",
+          "notes_folder_id": "1r4ueOxPXE-fGP3_7QU6LcwB6N8EBaWZU",
+          "branch": "mnc"
+        },
+        {
+          "slug": "coa",
+          "code": "",
+          "name": "COA",
+          "folder_id": "1w9rhWv57Xm-EPugkvSUoTMilykfqSc4b",
+          "pyqs_folder_id": "13GIq4tDoPp12w8i5ql4_F6Lixd1r4B07",
+          "notes_folder_id": "1xCEHus4LaLVSpTICoKYXzdySYYth3FQs",
+          "branch": "ece"
+        },
+        {
+          "slug": "coa",
+          "code": "",
+          "name": "COA",
+          "folder_id": "1-K1cWA2ZWxXkwTkiJEQz4_2elkTsNOIO",
+          "pyqs_folder_id": "1AzlVwN_OcyE56imYglG8nCc3JaeSZVlB",
+          "notes_folder_id": "1k1JCfULtNKxhOFf_C3FxzkDk_ohNU5oo",
+          "branch": "cse"
+        },
+        {
+          "slug": "daa",
+          "code": "",
+          "name": "DAA",
+          "folder_id": "1Ibbnd9koUHYFhpAUlpPhjP2EjjeTHczp",
+          "pyqs_folder_id": "1R9ni9_iUtLtgKkLXf3_2KLfztyCzdVKi",
+          "notes_folder_id": "1TwBC82krcQISCWHF8RLcje4aQ9Y9HuAn",
+          "branch": "mnc"
+        },
+        {
+          "slug": "daa",
+          "code": "",
+          "name": "DAA",
+          "folder_id": "1aaeRiid2atgLsWJEsLdDmiHke1MNnn56",
+          "pyqs_folder_id": "1NKbusBT00rKSSPolxI75chwuCvD2IBtp",
+          "notes_folder_id": "1X7JvG7xTIF37rttWyzcAYLBXvJ82Gz8L",
+          "branch": "cse"
+        },
+        {
+          "slug": "discrete-mathematics",
+          "code": "",
+          "name": "Discrete Mathematics",
+          "folder_id": "1n8wWfjyeDpFPDakfeQ2kjaFnB_-EhMjK",
+          "pyqs_folder_id": "1HxGF-ZU_vl9zcwpMSAEdz0g5f_2DdkvS",
+          "notes_folder_id": "1jl0_GGK3UsG6H7DhNvzv_jOPR02UUEGj",
+          "branch": "mnc"
+        },
+        {
+          "slug": "discrete-mathematics",
+          "code": "",
+          "name": "DISCRETE MATHEMATICS",
+          "folder_id": "1TKMyCyQ3xTM4oEgLlbk2eVYn7BeKV-D8",
+          "pyqs_folder_id": "15eNqdXhxY_eRtGogIT52bWZtdyqlfjaf",
+          "notes_folder_id": "1YbrHCPXDDdu0tMMEueWRBRWv3dDkkdF9",
+          "branch": "cse"
+        },
+        {
+          "slug": "evs",
+          "code": "",
+          "name": "EVS",
+          "folder_id": "1nuZUIpO2BsyWVa5oQk_pBvCYx_sW6Bwo",
+          "pyqs_folder_id": "1p7Gn1RzsRZz2JrLwudKARpGZx2kJuSTL",
+          "notes_folder_id": "198-TUzkByMq5FTKMzge1PZ-varfH-r3H",
+          "branch": "mae"
+        },
+        {
+          "slug": "hs",
+          "code": "",
+          "name": "HS",
+          "folder_id": "1rWUB4Vp-7-yge99MSMIx10J0JcL7xaTh",
+          "pyqs_folder_id": "1uOKa27yqeZ0yiTpcc1Q_zIXuJDMJEHlP",
+          "notes_folder_id": "161RunSs4KG0FYv9nDmlXJOdxI7O4jXZR",
+          "branch": "mae"
+        },
+        {
+          "slug": "iks",
+          "code": "",
+          "name": "iks",
+          "folder_id": "1ZzdQu_A92snt2OKH904XuSj-oc2QCm8_",
+          "pyqs_folder_id": "1zAW-CzBux2DDCiVGNeHh3PpO5QO4UHL1",
+          "notes_folder_id": "10nlrYvVS-dOw60NLHHobiWwOsz7dprHa",
+          "branch": "cse"
+        },
+        {
+          "slug": "iks",
+          "code": "",
+          "name": "IKS",
+          "folder_id": "1LGxZxNwaKTp7FqnV0tOE3IYscBiK-w_U",
+          "pyqs_folder_id": "1bDsh1btG17EsOUrcv1YDwkcrDo7gVHnl",
+          "notes_folder_id": "1GfPKpxNlnTzWZdTiuJyNQGzX8wt64MOF",
+          "branch": "mnc"
+        },
+        {
+          "slug": "maths-3",
+          "code": "",
+          "name": "MATHS-3",
+          "folder_id": "1gjcjnivmxKWDF7UPmhbLZIJ43wBAgkVu",
+          "pyqs_folder_id": "1cmxwUL0ueN-WqJ9bqrC9QLjqB3RZO1l_",
+          "notes_folder_id": "1zSohRT4EevNADZ7exdWi-5jIFcum9m-g",
+          "branch": "mae"
+        },
+        {
+          "slug": "oops",
+          "code": "",
+          "name": "OOPs",
+          "folder_id": "1-rPk23hCHQUWo_P3PUXdgTZ3XCFGW6rS",
+          "pyqs_folder_id": "1JjSRArfMLNXQitvyUIyInabXpwmCyl39",
+          "notes_folder_id": "1WH-e_LhmG4cZU6qeY4qa43IJul1gRm4U",
+          "branch": "ece"
+        },
+        {
+          "slug": "oops",
+          "code": "",
+          "name": "OOPS",
+          "folder_id": "1y_mLl_7e-E2_IS5TqR2uD160a0Hu2GJ2",
+          "pyqs_folder_id": "1gwuvPLDtMbpfmZnSlpvTXM_xurYnwGmj",
+          "notes_folder_id": "1JqXLo2b0yMrSeLKvGvan1On-Nyx-Y6qY",
+          "branch": "mae"
+        },
+        {
+          "slug": "oops",
+          "code": "",
+          "name": "OOPS",
+          "folder_id": "16bOQX3jsrGYufjirlDpaQD599orYaTKU",
+          "pyqs_folder_id": "1BW9me5q1n8w_OJ4SxdIR698qASTsaXvI",
+          "notes_folder_id": "1VePNcIXKFOdQVDTv1PgVliMpfEG9WJHp",
+          "branch": "mnc"
+        },
+        {
+          "slug": "oops",
+          "code": "",
+          "name": "OOPS",
+          "folder_id": "16nJzP2k8mUHrecua3h-G-iyOtP3ZnvuR",
+          "pyqs_folder_id": "1N2WfbI42eGxK6wc4-LziJpgGjmfLRlaZ",
+          "notes_folder_id": "1thYK3SHhypm6L3MoEupn9IOCGD4g-WAr",
+          "branch": "cse"
+        },
+        {
+          "slug": "pqys-all",
+          "code": "",
+          "name": "PQYS(ALL)",
+          "folder_id": "1KSu_Qxqi55LDivUld2YoSlroBw721ZFI",
+          "pyqs_folder_id": "1dmqJkhUryE_oGx0eQ4gqVM81yuysp0Tu",
+          "notes_folder_id": "1KSu_Qxqi55LDivUld2YoSlroBw721ZFI",
+          "branch": "mae"
+        },
+        {
+          "slug": "probability",
+          "code": "",
+          "name": "Probability",
+          "folder_id": "1VFOzmcpCAZMVN35VMAtt6vwzoCWJ8MI2",
+          "pyqs_folder_id": "1QBLyemkLnTEdE_Lgvccl3QMmb_xmaeCo",
+          "notes_folder_id": "1jNMT2eL4t_SaFBl24UuNUjp9PVXxTKjx",
+          "branch": "ece"
+        },
+        {
+          "slug": "probability-and-statistics",
+          "code": "",
+          "name": "Probability and statistics",
+          "folder_id": "10LyU0sa9I9_wKC_mMYzPWXzhYlIc8O-L",
+          "pyqs_folder_id": "1AntjWAT8T5e9oJEtH6x6Az-DhGLYaPXJ",
+          "notes_folder_id": "1_7VIK0HoFZAOTm4nDGHw4ScqEBuNwoW5",
+          "branch": "cse"
+        },
+        {
+          "slug": "probability-and-statistics",
+          "code": "",
+          "name": "Probability and Statistics",
+          "folder_id": "1SY-qv3ePj4JHBNnwYHF3qnNwhkNEyUeG",
+          "pyqs_folder_id": "1K9avRZeokeSgV4d2s_DVwOFg88trIOt5",
+          "notes_folder_id": "1nRj80H7wKR2_J4lyc1FY4klD4oaeCzy9",
+          "branch": "mnc"
+        },
+        {
+          "slug": "probability-statistics-and-random-process",
+          "code": "",
+          "name": "Probability, Statistics and Random Process",
+          "folder_id": "1XaoefR4Xa5UgUuQxX3Oy5W5dZHvcYYbq",
+          "pyqs_folder_id": "1CA_AF5wwVc2L_gQyJtAzMP0JGdz3zGRK",
+          "notes_folder_id": "1EUgrxSsaUuxDFDUXmfLeCk3INGF5EjmU",
+          "branch": "mae"
+        },
+        {
+          "slug": "solid-mechanics",
+          "code": "",
+          "name": "Solid Mechanics",
+          "folder_id": "1v63hF6wLqpwHca6U6Ia3rWiA5Zf4pGrC",
+          "pyqs_folder_id": "1Qmz9gPnmGgwPTxV0LtwzgOW9XY_EAY-z",
+          "notes_folder_id": "1TKNGRgxxVYK6Db_2uJdR4-jyUZRAdZeH",
+          "branch": "mae"
+        },
+        {
+          "slug": "solid-mechanics-lab",
+          "code": "",
+          "name": "Solid Mechanics Lab",
+          "folder_id": "1j07CDsn3CSIqrrjl1wGJR_r29Tp4iPlb",
+          "pyqs_folder_id": "1j07CDsn3CSIqrrjl1wGJR_r29Tp4iPlb",
+          "notes_folder_id": "1j07CDsn3CSIqrrjl1wGJR_r29Tp4iPlb",
+          "branch": "mae"
+        },
+        {
+          "slug": "theory-of-machines",
+          "code": "",
+          "name": "Theory of Machines",
+          "folder_id": "1b0Oe6u42F6wxTHihUsSNukvaxqcoZCul",
+          "pyqs_folder_id": "1b0-0SwwsEs7TKtLKYVEinyPhpTIhErsL",
+          "notes_folder_id": "1HP4XQQabdSl47nJTp3sxz2pCo1Oi1hXX",
+          "branch": "mae"
+        },
+        {
+          "slug": "theory-of-machines-lab",
+          "code": "",
+          "name": "Theory Of Machines (Lab)",
+          "folder_id": "1OkMTGaypvBtPFHvzNNzu6LeM6y6pcNZM",
+          "pyqs_folder_id": "1OkMTGaypvBtPFHvzNNzu6LeM6y6pcNZM",
+          "notes_folder_id": "1OkMTGaypvBtPFHvzNNzu6LeM6y6pcNZM",
+          "branch": "mae"
+        },
+        {
+          "slug": "thermodynamics",
+          "code": "",
+          "name": "Thermodynamics",
+          "folder_id": "1I5IbEsX-rvJdFME6n9D-NfytIIje95o4",
+          "pyqs_folder_id": "1xg9f50Jl7cexMsObWmOwzd4XdQKyxxiT",
+          "notes_folder_id": "1CPTax1LS8QwclxdlqYW-QcFKHHkdN4uZ",
+          "branch": "mae"
+        },
+        {
+          "slug": "vac-evs",
+          "code": "",
+          "name": "VAC ( evs)",
+          "folder_id": "1sK8nvTprvq3XXcgYBIBJIWyk9OjHRbFg",
+          "pyqs_folder_id": "1cY_TDfJOalVGqWAc2orK6LTBEx25ZdNe",
+          "notes_folder_id": "1tOQ7hDOnDE40cSmUyptmaFAm8q8Jmx90",
+          "branch": "ece"
+        }
+      ]
+    },
+    {
+      "semester_number": 4,
+      "title": "Semester 4",
+      "description": "Second year, Even Semester",
+      "folder_id": "1zwb47LximneDRyaOkqMLADtBcQpwYKz1",
+      "subjects": [
+        {
+          "slug": "ai",
+          "code": "",
+          "name": "AI",
+          "folder_id": "1UDpLxJOePALs_y_tC1sZmcgZJO-hg9ue",
+          "pyqs_folder_id": "1xjw1_2DTgu6LW6oWjxfyxE--c5XlhWoR",
+          "notes_folder_id": "1IbIbZZZ59ZBO6NItI36Pv-nykbIbG6ht",
+          "branch": "mnc"
+        },
+        {
+          "slug": "ai",
+          "code": "",
+          "name": "AI",
+          "folder_id": "1Dj25UNZB1-uAWxvbPEAXkEj5Y4k8AEYF",
+          "pyqs_folder_id": "1W19Z2BSGLv1_SFA2tM2tKnXOoFBtoaE-",
+          "notes_folder_id": "1ZpDSdghJmGRVwBxZRQbZDPkZIj-RpW9-",
+          "branch": "cse"
+        },
+        {
+          "slug": "analog-ele",
+          "code": "",
+          "name": "ANALOG ELE",
+          "folder_id": "19pEUd_HY10Mu7sWNfY8OrypEIbZl1Qg2",
+          "pyqs_folder_id": "1ZSofiXB7QaEsj3nXGzdG_e_1tbRh406u",
+          "notes_folder_id": "1fajlfqFqsfdW5Ex1wG6FeOamIFYVgRiY",
+          "branch": "mae"
+        },
+        {
+          "slug": "dbms",
+          "code": "",
+          "name": "DBMS",
+          "folder_id": "1Xq1IbJEe-NC2-qq9ufNYDtSV7D_2LzJv",
+          "pyqs_folder_id": "1cjY95hcbHvOhWPI3NTUP7u-Xe0V0vsCc",
+          "notes_folder_id": "1rUfpuN_guCmgbmPkDgDQZ3UjlYqguCJ0",
+          "branch": "mnc"
+        },
+        {
+          "slug": "dbms",
+          "code": "",
+          "name": "DBMS",
+          "folder_id": "1Pou2fIBvI6PiuUx2YAjtD63YM8bGg1v9",
+          "pyqs_folder_id": "1uBxTK1jgqZbiWb3scC2TQmD-cdd5UQO8",
+          "notes_folder_id": "1Vtgp-aTOH14Zgy4rJhy8LB4LOrDy_Lad",
+          "branch": "cse"
+        },
+        {
+          "slug": "design-of-machine-element",
+          "code": "",
+          "name": "DESIGN OF MACHINE ELEMENT",
+          "folder_id": "1c-nG4pAlxdlpUlYnXaJAG3efeXHjgBD1",
+          "pyqs_folder_id": "1r5rUB2idACmP8gvnGZ1nh0QuL9VuuKCf",
+          "notes_folder_id": "1l8fJdRAqyUhYYS2sX3bPDZHf0aiwMhl_",
+          "branch": "mae"
+        },
+        {
+          "slug": "dsp",
+          "code": "",
+          "name": "DSP",
+          "folder_id": "12TUcic87NCNrQrL0925zcCCvECUko19G",
+          "pyqs_folder_id": "1_aA2hK_zHkyPWJWT39bcbEKlU7tJEZ3l",
+          "notes_folder_id": "1VxhPJ310qJonm-M1gxJfZe4VuJi88B50",
+          "branch": "mnc"
+        },
+        {
+          "slug": "dsp",
+          "code": "",
+          "name": "DSP",
+          "folder_id": "1fuijbiV4wCAtQHILMYAuF1sPar0AMZxT",
+          "pyqs_folder_id": "19Pj3WtHNhAYE9c0HXKwIMoIeBiNto4mN",
+          "notes_folder_id": "1bubTR-daWo9jNWvkD0Ccmqkhr2v8JNeM",
+          "branch": "cse"
+        },
+        {
+          "slug": "fla",
+          "code": "",
+          "name": "FLA",
+          "folder_id": "1kcA_VbpYz6x3bDixkz70h20tz9DBZXbo",
+          "pyqs_folder_id": "1e043avyoCDB1bKCU_wd-yvKejmoZ9OK5",
+          "notes_folder_id": "1QthXprJVdwstexm8cpjxV6n1UCPjC7RU",
+          "branch": "mnc"
+        },
+        {
+          "slug": "fla",
+          "code": "",
+          "name": "FLA",
+          "folder_id": "1oguJNErglW8jVhBi5yjhbmRsgs4W6sV9",
+          "pyqs_folder_id": "1wylPGd1cUCSJTmTwJOZi6KzMSLa2O3iQ",
+          "notes_folder_id": "1-QRpIPFVfyoW0IrY0josGXiDg7pVg_xC",
+          "branch": "cse"
+        },
+        {
+          "slug": "fluid-mechanics",
+          "code": "",
+          "name": "FLUID MECHANICS",
+          "folder_id": "1Inn4ACZXrPQbgsDff_vb9nMHsCFIxD2l",
+          "pyqs_folder_id": "1yxUQBtBcclpm6HPqoNcTIC5nbusM1zQd",
+          "notes_folder_id": "1P5EptKcoUhktG7cO_FQD9ivYQovRrnrT",
+          "branch": "mae"
+        },
+        {
+          "slug": "kom",
+          "code": "",
+          "name": "KOM",
+          "folder_id": "1bYRFr9orA_BN8zbexqqx2FgmNR_fOEy3",
+          "pyqs_folder_id": "1n_EJlVw42vvg9s3mdOU54b5JNf-8kKhe",
+          "notes_folder_id": "18C6CGoMNQm0JxqpIx0t8ZIBmPvHEOcmJ",
+          "branch": "mae"
+        },
+        {
+          "slug": "manufacturing-science",
+          "code": "",
+          "name": "MANUFACTURING SCIENCE",
+          "folder_id": "107JNR1J-OYyi6cTdKsfvJrY7iKEX4NIi",
+          "pyqs_folder_id": "1pvRc4eweeoJlDThnF1u_cpKYBaRR5fzf",
+          "notes_folder_id": "19K0ejzgFB10W4-DKVBZl0qfVczeeMQ_W",
+          "branch": "mae"
+        },
+        {
+          "slug": "microprocessing-and-interface",
+          "code": "",
+          "name": "Microprocessing_and_interface",
+          "folder_id": "1ptkamgdJt_-uHZIqMwVW5xI5aTPkLhTn",
+          "pyqs_folder_id": "1lJ0RZG09j3ureS1eqMmzqHMb6TPaDFGs",
+          "notes_folder_id": "1nwNHZbuBtHZfSZE0w-90wLTd5GIHEjr2",
+          "branch": "cse"
+        },
+        {
+          "slug": "microprocessor",
+          "code": "",
+          "name": "MICROPROCESSOR",
+          "folder_id": "17hA3qGJQP2upSenSdQEuYwazPEoxCNuX",
+          "pyqs_folder_id": "1B6ewlBD6Cd2BpSWWIYfReDilShanAunq",
+          "notes_folder_id": "1L0KVWoJWXkD9CQFvTOe9R5G44dzJqH2W",
+          "branch": "mnc"
+        },
+        {
+          "slug": "misce",
+          "code": "",
+          "name": "MISCE",
+          "folder_id": "1druSR-9GhZdgncI3xb6NVpA8wcCZGNNK",
+          "pyqs_folder_id": "1druSR-9GhZdgncI3xb6NVpA8wcCZGNNK",
+          "notes_folder_id": "1druSR-9GhZdgncI3xb6NVpA8wcCZGNNK",
+          "branch": "mae"
+        },
+        {
+          "slug": "os",
+          "code": "",
+          "name": "OS",
+          "folder_id": "15XKhx0zt4no2ZTclHY4M_z3lDTds4YwP",
+          "pyqs_folder_id": "1CB70WCwsvn18cZ_N5XMK5dBXPv29V6bQ",
+          "notes_folder_id": "16ateKcOStg4bT4cAgtpAESG2WTm_aORE",
+          "branch": "mnc"
+        },
+        {
+          "slug": "os",
+          "code": "",
+          "name": "OS",
+          "folder_id": "1IGkqHVtL906F2qGd4eL4GC400gHwGHn3",
+          "pyqs_folder_id": "1NxKJEVfEvllpjyHTOzziUAC5pObx3b1N",
+          "notes_folder_id": "1ZuhjzYK4q0DKzYDArq6dk24jFDlGj-Mi",
+          "branch": "cse"
+        },
+        {
+          "slug": "probability-and-stats",
+          "code": "",
+          "name": "PROBABILITY AND STATS",
+          "folder_id": "1h8KDTIqNk7b97xqPPoylF0yN_Z-7dKic",
+          "pyqs_folder_id": "1e9NSh9jI9BXEV7eZzkLJ8ECL2cRBp0BG",
+          "notes_folder_id": "12qHBhAw7VoiKM0Mp3M_WNfwcxPkkHBXX",
+          "branch": "mae"
+        },
+        {
+          "slug": "vac",
+          "code": "",
+          "name": "VAC",
+          "folder_id": "1AYV9z9qR_Mw2feUrw1l-FCaV5BFBqx7Z",
+          "pyqs_folder_id": "1m5ZdrzlJw8jjJ51F8Bw5kmdSd1jjcJtR",
+          "notes_folder_id": "1eFH5AWBhg5TFe_tZatu_9yIU4sCFaYJX",
+          "branch": "mnc"
+        },
+        {
+          "slug": "vac",
+          "code": "",
+          "name": "VAC",
+          "folder_id": "1ldbbtY4tMJGX5tnhdnmC9qDzKHI0H4sI",
+          "pyqs_folder_id": "1oQqWFEfc9gDKGQyzCsjdFWWwZcFV60KR",
+          "notes_folder_id": "1mTDuCaZ8OApjdcX4ltsyGvVMPf-xOO6J",
+          "branch": "cse"
+        }
+      ]
+    },
+    {
+      "semester_number": 5,
+      "title": "Semester 5",
+      "description": "Third year, Odd Semester",
+      "folder_id": "1c4qwV6mOcrR5X1lTtbgsJMQrFZdpR62N",
+      "subjects": [
+        {
+          "slug": "ai",
+          "code": "",
+          "name": "AI",
+          "folder_id": "1gcxJocRMJlZ8Rs1srhdMyV1PNPR8J0qA",
+          "pyqs_folder_id": "1xo1D-d9K5LahQMdyRDcaRDaxdRnbAuvK",
+          "notes_folder_id": "1aJQA_9A2VPlUIUw9-Rg8f9Ck1IkSvsAZ",
+          "branch": "mae"
+        },
+        {
+          "slug": "computational-intelligence",
+          "code": "",
+          "name": "Computational Intelligence",
+          "folder_id": "14a6nSWD7QgQOPtN7hj0Kw3uC7M6YCOJh",
+          "pyqs_folder_id": "12b6r_X21ZHg4177gKi4FdCRLyye46RDn",
+          "notes_folder_id": "1kvsFhIR_75FE9Csr7FJJVdtpeJ-Ybp4P",
+          "branch": "mnc"
+        },
+        {
+          "slug": "computational-intelligence",
+          "code": "",
+          "name": "Computational Intelligence",
+          "folder_id": "158m0mAQU5ErscGWoOS_P98Fce0Tk2HLn",
+          "pyqs_folder_id": "174rR1p0W5lZMNUNQ_dMQr0uogJUhxt96",
+          "notes_folder_id": "12jvbMClhs9Y29-BGbu95RitFMeOFOv1y",
+          "branch": "ece"
+        },
+        {
+          "slug": "computational-intelligence",
+          "code": "",
+          "name": "Computational Intelligence",
+          "folder_id": "1zwcr463hd7Yjv7tMZYELs4SLUyNMTPlV",
+          "pyqs_folder_id": "1EGRKUZicBoA9AHbRLw2Dep5H-2jN1ybU",
+          "notes_folder_id": "1dtC1yUY0bIn-Rk0n67MVDc9Pf-duqUOK",
+          "branch": "cse"
+        },
+        {
+          "slug": "computer-networks",
+          "code": "",
+          "name": "COMPUTER NETWORKS",
+          "folder_id": "1P2MG4fhbg0asHyDXXrC8hCGIZxswlQDu",
+          "pyqs_folder_id": "1DH_Y_K1dKQPYypc92aACXixmQUp4JwoS",
+          "notes_folder_id": "1xJhCzgpnqkSLqsQ34qX-VLF_Je1iElLI",
+          "branch": "cse"
+        },
+        {
+          "slug": "controll-system",
+          "code": "",
+          "name": "CONTROLL SYSTEM",
+          "folder_id": "1e9NilvjSxJx_o-WqC7_zalckMMNOACfj",
+          "pyqs_folder_id": "1LwnBVUfgMxbL1L9WJEcfgxgtwB6SxwPF",
+          "notes_folder_id": "15fYDtAAan1OYPYukTuzRwcYOskAA0j0p",
+          "branch": "mae"
+        },
+        {
+          "slug": "daa-minor",
+          "code": "",
+          "name": "DAA(MINOR)",
+          "folder_id": "1xeETwMioST9ITkOkTVZxadxnclyRvSt5",
+          "pyqs_folder_id": "1fsX35v3d6mV9N70IJcdexaNt2nm739vn",
+          "notes_folder_id": "12KgoJQE9aP6r1fh_Hn12EKrnbbuA6UFP",
+          "branch": "mae"
+        },
+        {
+          "slug": "digital-signal-processing",
+          "code": "",
+          "name": "Digital Signal Processing",
+          "folder_id": "1Y26jA8NxzYW_0BhupbRPGopr-nRqCGtk",
+          "pyqs_folder_id": "1FqsyqkoKTegylpEzG36ZpXHlsGS1gROo",
+          "notes_folder_id": "1bXhHZ2eOiNyxwHGlTTg3Oa7_MShQ1fTd",
+          "branch": "ece"
+        },
+        {
+          "slug": "dom",
+          "code": "",
+          "name": "DOM",
+          "folder_id": "1Ar74RYNdw04LL6gQiXGyQnJDPyYipheF",
+          "pyqs_folder_id": "1gnAOLYSAYY_9T4HpDt33Cj1lYhBrfPf0",
+          "notes_folder_id": "1YOJGF6h7jjb3148fv_pbtrItN7ltdwq6",
+          "branch": "mae"
+        },
+        {
+          "slug": "dsp",
+          "code": "",
+          "name": "DSP",
+          "folder_id": "1tIHlQ-8CVPTG2rus_X4qTUWdt04-A4W5",
+          "pyqs_folder_id": "1amvMupmdKObzhsw3jNP75JCf6Ak1-Vb3",
+          "notes_folder_id": "1aitE724QsU4mMTLxsL-dvX5wrI4Mp-dl",
+          "branch": "mae"
+        },
+        {
+          "slug": "finance",
+          "code": "",
+          "name": "FINANCE",
+          "folder_id": "1miXyRWqVxtbpKpxZEZ0hq7CJdL-tlC2s",
+          "pyqs_folder_id": "1GS410b0G3eW7TTP5H4hzxmPkSzygi_ML",
+          "notes_folder_id": "1BW8v-4gwX_ZfbhP-P131jz-nNl18K5gC",
+          "branch": "mnc"
+        },
+        {
+          "slug": "graph-algo",
+          "code": "",
+          "name": "GRAPH ALGO",
+          "folder_id": "1SoYacqs2S0pWPaxCbaslkC0ERvRtMWji",
+          "pyqs_folder_id": "1wt1bTRq64w9kWx8gNi56tezJiURdnurO",
+          "notes_folder_id": "13R1p5YxCg4dsq6xcpMbKYzs-VnP2J6ld",
+          "branch": "mnc"
+        },
+        {
+          "slug": "graph-algo",
+          "code": "",
+          "name": "GRAPH ALGO",
+          "folder_id": "1K2SohTUqRoALxDRR6fbuIFsi_Ijtv2BW",
+          "pyqs_folder_id": "1jRTiBmtk3WujtbSW3_mzlx-Ip_8D0KjL",
+          "notes_folder_id": "1i-a8hNzfAaTVZjxNOiv2aAAikX-ZYhn9",
+          "branch": "cse"
+        },
+        {
+          "slug": "graph-algorihtm",
+          "code": "",
+          "name": "Graph Algorihtm",
+          "folder_id": "1_N--NxrE8oEs9B2fyATZJlsU8cSWviZX",
+          "pyqs_folder_id": "1VaCIe46tv8OoxvcvQRfJR3to4HQaDrRm",
+          "notes_folder_id": "17jDBJ_liiD5BTnYjZRQossz-KZ68laBL",
+          "branch": "ece"
+        },
+        {
+          "slug": "industry-4-0",
+          "code": "",
+          "name": "Industry 4.0",
+          "folder_id": "1rO09WXO8iDWP061FoCrtxlbazAPaenHD",
+          "pyqs_folder_id": "1rO09WXO8iDWP061FoCrtxlbazAPaenHD",
+          "notes_folder_id": "1rO09WXO8iDWP061FoCrtxlbazAPaenHD",
+          "branch": "ece"
+        },
+        {
+          "slug": "iot",
+          "code": "",
+          "name": "IOT",
+          "folder_id": "1-hyNZSL3kXoExsqV3xa8tPJIjMY-xTsc",
+          "pyqs_folder_id": "1hmDbQW1vLfUkSDQ7AsceFBEtdK0qmxgn",
+          "notes_folder_id": "1R0z3Arq2TLyBYgubQX_72nuaQ9A1te8y",
+          "branch": "mae"
+        },
+        {
+          "slug": "iot-and-emebedded-systems",
+          "code": "",
+          "name": "Iot and Emebedded Systems",
+          "folder_id": "1GrpVbK1cGINvCPtJhMXHEPiDPf67tPu2",
+          "pyqs_folder_id": "1jSvpaD-gk8WgIw3DNTIoMz-yaJ9Km_td",
+          "notes_folder_id": "1OYJVq1mr026jGVDov-1iGGbMN4UrLopb",
+          "branch": "ece"
+        },
+        {
+          "slug": "java-programming",
+          "code": "",
+          "name": "JAVA PROGRAMMING",
+          "folder_id": "1F2DJWpwfMCab0LNX9daDjuWdRqz6cige",
+          "pyqs_folder_id": "1F2DJWpwfMCab0LNX9daDjuWdRqz6cige",
+          "notes_folder_id": "1F2DJWpwfMCab0LNX9daDjuWdRqz6cige",
+          "branch": "ece"
+        },
+        {
+          "slug": "machine-learning",
+          "code": "",
+          "name": "MACHINE LEARNING",
+          "folder_id": "1mfZuoxUb_GuMGXPIsECal6bAelYh6Z7c",
+          "pyqs_folder_id": "1ZsXaZe2ZNLCuycrYBKRgTadJAMme4Oko",
+          "notes_folder_id": "1r7wpp_q5x1SlDDMMpqACsjVdlAEDmH2j",
+          "branch": "mnc"
+        },
+        {
+          "slug": "machine-learning",
+          "code": "",
+          "name": "MACHINE LEARNING",
+          "folder_id": "1s_f0J7lYaD52KVgjSIxrpmg-DtwUy87v",
+          "pyqs_folder_id": "1YB659HCombBuDuZV2kay6B6huiso-0Gq",
+          "notes_folder_id": "1aGHM4b8msgW3zLOdilomv4PudX5BP7i_",
+          "branch": "cse"
+        },
+        {
+          "slug": "mathematical-modeling",
+          "code": "",
+          "name": "Mathematical Modeling",
+          "folder_id": "1GuWn-4HJlhksm7NHvRQokrR5hAaOElR3",
+          "pyqs_folder_id": "1GuWn-4HJlhksm7NHvRQokrR5hAaOElR3",
+          "notes_folder_id": "1GuWn-4HJlhksm7NHvRQokrR5hAaOElR3",
+          "branch": "ece"
+        },
+        {
+          "slug": "principal-of-management",
+          "code": "",
+          "name": "Principal of Management",
+          "folder_id": "1n0bVmGNXsBuzLDqk1l8EaXMQ4wM0m7JF",
+          "pyqs_folder_id": "1n0bVmGNXsBuzLDqk1l8EaXMQ4wM0m7JF",
+          "notes_folder_id": "1n0bVmGNXsBuzLDqk1l8EaXMQ4wM0m7JF",
+          "branch": "ece"
+        },
+        {
+          "slug": "pyqs",
+          "code": "",
+          "name": "PYQS",
+          "folder_id": "1js236aK2jNQKaVaeNdVHH9OL8fDdoJbv",
+          "pyqs_folder_id": "1js236aK2jNQKaVaeNdVHH9OL8fDdoJbv",
+          "notes_folder_id": "1js236aK2jNQKaVaeNdVHH9OL8fDdoJbv",
+          "branch": "mae"
+        },
+        {
+          "slug": "sensors",
+          "code": "",
+          "name": "SENSORS",
+          "folder_id": "1Lok1AJJb1IYeIsRWh2uIDx1GcVmltRMt",
+          "pyqs_folder_id": "178EZK2-CEZNK46bS_RcaCp4GA3vl_MI-",
+          "notes_folder_id": "1pKvrFN5Y6W_QkagLoE16lE6VIjeXWE6c",
+          "branch": "mae"
+        },
+        {
+          "slug": "software-eng",
+          "code": "",
+          "name": "SOFTWARE ENG",
+          "folder_id": "12od_cftbmC9_UIDEsW0CzaVTmSRkDnjn",
+          "pyqs_folder_id": "1Py__r4cXyULuYcXoMei42OMLKYW_1_JP",
+          "notes_folder_id": "1kd_ikYQFhCi3hZrEQorXwkALCZozrevQ",
+          "branch": "cse"
+        },
+        {
+          "slug": "vlsi",
+          "code": "",
+          "name": "VLSI",
+          "folder_id": "1vhhFoQQyDxf6pk0kdoY4LLKM9fV-FPwu",
+          "pyqs_folder_id": "1G0_d4RCgJ7MtCcJnASJf8CSWjm2WkSyC",
+          "notes_folder_id": "1oKA5xUSOEogA3wUuGxRTJ6D2jg5BAayR",
+          "branch": "ece"
+        }
+      ]
+    },
+    {
+      "semester_number": 6,
+      "title": "Semester 6",
+      "description": "Third year, Even Semester",
+      "folder_id": "1g9usKVU4uYKG0nCnoeij6tAP824wRgyw",
+      "subjects": [
+        {
+          "slug": "antena",
+          "code": "",
+          "name": "ANTENA",
+          "folder_id": "1cHsuyjxQY9KMGmWSJ1MFUd6Nf3hRI0sW",
+          "pyqs_folder_id": "1EMuHAqsXFPLxzwb1FiUBvN4k6-dUz80q",
+          "notes_folder_id": "1YeWVLFgHRKA-XsVctLOAnhQQBQDMGpEK",
+          "branch": "ece"
+        },
+        {
+          "slug": "ci",
+          "code": "",
+          "name": "CI",
+          "folder_id": "13JN8wWcAAkwWnGKBj0iqfP8JXy0GYR98",
+          "pyqs_folder_id": "1p8AjpuBe-xQalKF5-hGAw5SZY5IHxVi3",
+          "notes_folder_id": "1G44Vd_eedDA3Yuwp7xhjNAYz-5pnhQH_",
+          "branch": "mae"
+        },
+        {
+          "slug": "computer-vision",
+          "code": "",
+          "name": "COMPUTER VISION",
+          "folder_id": "1ASGYtiFavYEy7ODvp1LgQg-xaHY492bD",
+          "pyqs_folder_id": "1gO4e5Rj3_tIl2NwGCfbjgB_-t6_gqoXz",
+          "notes_folder_id": "1jA56kMj4rmuOHpM4Qq5qU7VNsdztrUYh",
+          "branch": "ece"
+        },
+        {
+          "slug": "environmental",
+          "code": "",
+          "name": "ENVIRONMENTAL",
+          "folder_id": "1LE95RYcGS0RLrgnqPTEbkPrJa5d1SUeN",
+          "pyqs_folder_id": "1uQBAoSTbBVH2bOPitz0fxyOwYHCV5w8C",
+          "notes_folder_id": "1EeOwCjLyiesMFXcSS0EUaTb6rC8iSoiU",
+          "branch": "mae"
+        },
+        {
+          "slug": "evs",
+          "code": "",
+          "name": "EVS",
+          "folder_id": "1JHgUNk51Q789KAtVsQca3suTTojN53dw",
+          "pyqs_folder_id": "1ZPINGzb0X3xZWEsF_GyVlAr59IXA1RH7",
+          "notes_folder_id": "1QkKKdIPsJVoAatoKdvvdOdll_fkc3XF3",
+          "branch": "ece"
+        },
+        {
+          "slug": "fem",
+          "code": "",
+          "name": "FEM",
+          "folder_id": "1oK8Hx2EQb2FGty5VMEFTXCqSaML_HStW",
+          "pyqs_folder_id": "1lJ1XGL-clEn0zthGxWi2jae7LFklhpdU",
+          "notes_folder_id": "1JuFaF3_kXEmAXdTzrwUcE_7xJWBYjlEH",
+          "branch": "mae"
+        },
+        {
+          "slug": "m-a",
+          "code": "",
+          "name": "M & A",
+          "folder_id": "1HQIA1cQ6K4jk6Y1gUpjSKC4g-Lr-_7yr",
+          "pyqs_folder_id": "1bCDmK_xEhJIR4tPnWc4Ki1McugsGnTzb",
+          "notes_folder_id": "1Gi1EsHVlOLdu1NO7pWMi4nr7pcagztDW",
+          "branch": "mae"
+        },
+        {
+          "slug": "mecha-and-auto",
+          "code": "",
+          "name": "MECHA AND AUTO",
+          "folder_id": "1x2AcTQIb0G5LsG3a6YVaziclEBryisfl",
+          "pyqs_folder_id": "1HXTF0NWbx4JYBjRwKbvXJoURLWHS9Jtt",
+          "notes_folder_id": "1omB5eBR_lrhT52mXG7nFMEAF1vZuU4LD",
+          "branch": "ece"
+        },
+        {
+          "slug": "mems",
+          "code": "",
+          "name": "MEMS",
+          "folder_id": "1LJy_HvvjPls8qpaqUEeIWgv4UN2bptd5",
+          "pyqs_folder_id": "1uM2LTOQtI0j0TsO7c8mLL_pGN6FPHnC6",
+          "notes_folder_id": "1GHbtmO4w5j8Wn1wyAH66_IBcc4oXJBQf",
+          "branch": "mae"
+        },
+        {
+          "slug": "oops",
+          "code": "",
+          "name": "OOPS",
+          "folder_id": "1uiQUqBBLIrujOw-2QtKWm3-85hiFmHFI",
+          "pyqs_folder_id": "1-ze-72gmDTUoxDChdoMzDYvCV6suJXd0",
+          "notes_folder_id": "1SqUDbFGVhZ9Vx3myF6lCyu7E2FfBICDZ",
+          "branch": "ece"
+        },
+        {
+          "slug": "recent-trend-in-wireless-communication",
+          "code": "",
+          "name": "RECENT TREND IN WIRELESS COMMUNICATION",
+          "folder_id": "1TQARrS0_z_ETSk4rZeh9vrJe7Qqk1Tph",
+          "pyqs_folder_id": "1TA6Vg3hHr7iCDhOJME0gWvcx1qAvPVsZ",
+          "notes_folder_id": "1JZc84ub0Ll3KliC_kB1UZOmNh2nk1YD1",
+          "branch": "ece"
+        },
+        {
+          "slug": "sensors-and-actuators",
+          "code": "",
+          "name": "SENSORS AND ACTUATORS",
+          "folder_id": "1Fb4E-VqLWZWo2Vl3aQf336pkjVJFSlkA",
+          "pyqs_folder_id": "1R5Nbv0iOPPAjFlivoWLH_Vu7ryQpVib7",
+          "notes_folder_id": "1UdIJLYAoBKAiHZYMenWBHDgv-fj9Qd2t",
+          "branch": "ece"
+        }
+      ]
+    },
+    {
+      "semester_number": 7,
+      "title": "Semester 7",
+      "description": "Fourth year, Odd Semester",
+      "folder_id": "134ZCJ-026ncVYlURjQBNdfM_6OsezPFn",
+      "subjects": [
+        {
+          "slug": "e-hv",
+          "code": "",
+          "name": "E & HV",
+          "folder_id": "1lIjFvV6Q89NmLYjNWnYs3xqXfPZq0gL_",
+          "pyqs_folder_id": "1M6tDlfa_GSpQGSybQxHrhqdqyqSk_fJV",
+          "notes_folder_id": "1VTxR0oqlNBNBe_lAvUANF13XOkh3FlLY",
+          "branch": "mae"
+        },
+        {
+          "slug": "introduction-to-data-science",
+          "code": "",
+          "name": "Introduction to data science",
+          "folder_id": "1Ga4Kwwzf5LhIpmH58IxB61xHLIUb6dWB",
+          "pyqs_folder_id": "1Ga4Kwwzf5LhIpmH58IxB61xHLIUb6dWB",
+          "notes_folder_id": "1Ga4Kwwzf5LhIpmH58IxB61xHLIUb6dWB",
+          "branch": "ece"
+        },
+        {
+          "slug": "introduction-to-french-language",
+          "code": "",
+          "name": "Introduction to French Language",
+          "folder_id": "1aR5i2l5aNOt-_aby0IkTE9kzFtnNMDjQ",
+          "pyqs_folder_id": "1aR5i2l5aNOt-_aby0IkTE9kzFtnNMDjQ",
+          "notes_folder_id": "1aR5i2l5aNOt-_aby0IkTE9kzFtnNMDjQ",
+          "branch": "ece"
+        },
+        {
+          "slug": "introduction-to-german-language",
+          "code": "",
+          "name": "Introduction to German Language",
+          "folder_id": "1ye4UnCpcjoRtE51c0BkQRPfot8rsBpac",
+          "pyqs_folder_id": "1ye4UnCpcjoRtE51c0BkQRPfot8rsBpac",
+          "notes_folder_id": "1ye4UnCpcjoRtE51c0BkQRPfot8rsBpac",
+          "branch": "ece"
+        },
+        {
+          "slug": "medical-imaging-and-bio-sensors",
+          "code": "",
+          "name": "Medical Imaging and Bio Sensors",
+          "folder_id": "1NiSIKmT_1NMxeHF2VQe613cjaiAK60rY",
+          "pyqs_folder_id": "1NiSIKmT_1NMxeHF2VQe613cjaiAK60rY",
+          "notes_folder_id": "1NiSIKmT_1NMxeHF2VQe613cjaiAK60rY",
+          "branch": "ece"
+        },
+        {
+          "slug": "modeling-simulation-of-nanoscale-device",
+          "code": "",
+          "name": "Modeling _Simulation of NanoScale Device",
+          "folder_id": "1YOkjNjCWapzMF6HhHASWy5uVIcBPL1AE",
+          "pyqs_folder_id": "1YOkjNjCWapzMF6HhHASWy5uVIcBPL1AE",
+          "notes_folder_id": "1YOkjNjCWapzMF6HhHASWy5uVIcBPL1AE",
+          "branch": "ece"
+        },
+        {
+          "slug": "professional-ethics-for-engineers",
+          "code": "",
+          "name": "Professional Ethics for Engineers",
+          "folder_id": "1p97T75ODTmJRYPLQhGl1dYXfuGxku_Z3",
+          "pyqs_folder_id": "1p97T75ODTmJRYPLQhGl1dYXfuGxku_Z3",
+          "notes_folder_id": "1p97T75ODTmJRYPLQhGl1dYXfuGxku_Z3",
+          "branch": "ece"
+        },
+        {
+          "slug": "quality-controll",
+          "code": "",
+          "name": "Quality Controll",
+          "folder_id": "1FE9XKFtBAJoJbaXxhuT1eT3Er5XMkWw-",
+          "pyqs_folder_id": "1DvpYYaBbektqQhA1VZc-PNk5SUsxBDnK",
+          "notes_folder_id": "1BFSg0v0Gi-VxVowdrAngqMOw0dR3t-tE",
+          "branch": "mae"
+        },
+        {
+          "slug": "robotics",
+          "code": "",
+          "name": "Robotics",
+          "folder_id": "1M_YraIAGB3zea6ehwYpcoF49AefZ6yvG",
+          "pyqs_folder_id": "1M_YraIAGB3zea6ehwYpcoF49AefZ6yvG",
+          "notes_folder_id": "1M_YraIAGB3zea6ehwYpcoF49AefZ6yvG",
+          "branch": "mae"
+        },
+        {
+          "slug": "satelite-communication",
+          "code": "",
+          "name": "Satelite  Communication",
+          "folder_id": "1EtSJWkmLujC3aXgwTsQnqTu2469d0oTJ",
+          "pyqs_folder_id": "1EtSJWkmLujC3aXgwTsQnqTu2469d0oTJ",
+          "notes_folder_id": "1EtSJWkmLujC3aXgwTsQnqTu2469d0oTJ",
+          "branch": "ece"
+        },
+        {
+          "slug": "system-design-and-verilog",
+          "code": "",
+          "name": "System Design and Verilog",
+          "folder_id": "1Z15EPfkovTgAgVy9X3Df6XaIa6UohQ41",
+          "pyqs_folder_id": "1Z15EPfkovTgAgVy9X3Df6XaIa6UohQ41",
+          "notes_folder_id": "1Z15EPfkovTgAgVy9X3Df6XaIa6UohQ41",
+          "branch": "ece"
+        }
+      ]
+    },
+    {
+      "semester_number": 8,
+      "title": "Semester 8",
+      "description": "Fourth year, Even Semester",
+      "folder_id": "1rwuLEqWEUQptCKE3zNXQtruV6mMTsADS",
+      "subjects": []
+    }
+  ]
+}
